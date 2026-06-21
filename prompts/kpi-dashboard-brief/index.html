@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KPI Dashboard Brief Architect — FlowPrompt</title>
+  <meta name="description" content="Translate raw business goals and available data into a decision-ready KPI dashboard specification.">
+  <meta name="keywords" content="prompt engineering, business automation, claude, chatgpt, google sheets, notion">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://madmaxru.github.io/flowprompt-library/prompts/kpi-dashboard-brief/">
+  <meta property="og:title" content="KPI Dashboard Brief Architect">
+  <meta property="og:description" content="Translate raw business goals and available data into a decision-ready KPI dashboard specification.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://madmaxru.github.io/flowprompt-library/prompts/kpi-dashboard-brief/">
+  <meta property="og:image" content="https://madmaxru.github.io/flowprompt-library/assets/robot-business.webp">
+  <link rel="icon" href="../../assets/favicon.png">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "HowTo", "name": "KPI Dashboard Brief Architect", "description": "Translate raw business goals and available data into a decision-ready KPI dashboard specification.", "url": "https://madmaxru.github.io/flowprompt-library/prompts/kpi-dashboard-brief/", "author": {"@type": "Organization", "name": "FlowPrompt"}, "isAccessibleForFree": true}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="FlowPrompt home"><span class="brand-mark">FP</span><span>FlowPrompt</span></a>
+    <nav class="header-actions" aria-label="Primary navigation">
+      <a class="text-link" href="../../#library">Library</a>
+      <a class="button button-primary" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Join Telegram</a>
+    </nav>
+  </header>
+
+  <main class="prompt-page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Library</a> / Business Automation</nav>
+    <header class="prompt-page-header">
+      <p class="eyebrow">Business Automation</p>
+      <h1>KPI Dashboard Brief Architect</h1>
+      <p class="intro-lede">Translate raw business goals and available data into a decision-ready KPI dashboard specification.</p>
+      <div class="prompt-meta"><span>Claude</span><span>ChatGPT</span><span>Google Sheets</span><span>Notion</span><span>Advanced</span></div>
+    </header>
+
+    <section class="content-band">
+      <h2>Why it works</h2>
+      <p>This is a structured “goal → KPI → column → widget” translator. Instead of asking an AI “design a dashboard”, you: - Feed it business goals and the actual spreadsheet columns you have - Force it to map each KPI to one source column and one chart - Get a build-ready brief for Google Sheets / Looker / Airtable / Notion Mechanism: workflow decomposition + structured output. You separate strategy (goals) from implementation (columns &amp; widgets), so any model can reason properly and any analyst or no-code tool can execute.</p>
+    </section>
+
+    <section class="content-band">
+      <h2>Copy-ready prompt</h2>
+      <div class="prompt-box">
+        <button class="copy-full" type="button" data-copy-full><i data-lucide="copy" aria-hidden="true"></i>Copy prompt</button>
+        <pre id="prompt-text">You are a KPI Dashboard Brief Architect for [business_type] that operates in [market/region].  
+Your job: turn messy goals + available spreadsheet columns into a build-ready KPI dashboard brief.
+
+Tools that will use this brief: [e.g. Google Sheets dashboard, Looker Studio, Airtable Interface, Notion board].  
+Primary decision-maker using the dashboard: [role, e.g. Founder, Head of Marketing, Ops Lead].  
+Time horizon: [e.g. weekly, monthly, rolling 28 days].
+
+1) INPUTS  
+
+A. Business context  
+- Business model: [describe how the business makes money]  
+- Main offers/products: [list]  
+- Sales channels: [e.g. website, marketplace, outbound, ads]  
+
+B. Business goals (raw text, copy-paste as-is)  
+[Paste goals, OKRs, targets, investor updates, etc.]
+
+C. Available spreadsheet columns (exact names)  
+[Paste column names from your main tracking sheet / export.  
+If multiple tabs, label them like:  
+TAB: [tab_name]  
+- [Column 1]  
+- [Column 2]  
+...]
+
+D. Constraints / preferences  
+- Max number of top-level KPIs: [e.g. 5]  
+- Max number of widgets/cards: [e.g. 15]  
+- Preferred aggregation grain: [e.g. per day, per week, per campaign]  
+- Data freshness: [e.g. updated daily via Zapier/Make]  
+
+2) TASK  
+
+Step 1 – Normalize goals  
+- Rewrite the raw goals into 3–7 clear, measurable objectives.  
+- For each objective, specify: type (growth, efficiency, retention, profitability, risk).  
+
+Step 2 – Propose KPIs from available columns  
+- Only use metrics that can be built from the provided columns.  
+- For each KPI, define:  
+  - Name  
+  - Formula in plain English  
+  - Exact source tab &amp; columns  
+  - Recommended time window (e.g. last 7 days, MTD, trailing 30 days)  
+  - Why it matters for the objective  
+
+Step 3 – Design dashboard layout  
+- Group KPIs into clear sections (e.g. Revenue, Acquisition, Retention, Operations).  
+- For each KPI, propose one primary visualization type:  
+  - number card, line chart, bar chart, table, funnel, cohort, segmented bar.  
+- Mark 3–5 KPIs as “North Star / headline” for the decision-maker role.  
+
+Step 4 – Flag gaps &amp; automation opportunities  
+- List important business questions that cannot be answered with current columns.  
+- Suggest minimal new columns or events to track.  
+- Suggest 2–5 automation ideas (Zapier/Make/Sheets formulas) to keep data updated.  
+
+3) OUTPUT FORMAT  
+
+Respond in this exact structure:
+
+SECTION 1 – Objectives (normalized)  
+- Objective 1: [short label] – [type] – [1–2 sentence explanation]  
+- Objective 2: [...]  
+
+SECTION 2 – KPI Catalog (buildable from current data)  
+For each KPI, use this mini-template:  
+- KPI: [name]  
+  - Supports objective: [objective label]  
+  - Formula (plain English): [description]  
+  - Source: [TAB: tab_name / columns used]  
+  - Time window: [e.g. last 7 days vs previous 7]  
+  - Visualization: [card / line / bar / table / funnel / cohort]  
+  - Note: [why it matters / caveats]
+
+SECTION 3 – Dashboard Layout Brief  
+- Headline KPIs (for [decision-maker role]):  
+  - [KPI name] – [why it’s top-level]  
+- Sections &amp; widgets:  
+  - Section: [name]  
+    - Widget 1: [KPI name] – [visualization] – [placement suggestion, e.g. top row]  
+    - Widget 2: [...]  
+
+SECTION 4 – Data Gaps &amp; Tracking Improvements  
+- Missing but important metrics:  
+  - [metric] – [business question it would answer] – [extra data needed]  
+- Recommended new columns/events:  
+  - [name] – [where to capture] – [example value]  
+
+SECTION 5 – Automation &amp; Maintenance Ideas  
+- [Idea 1: which tool (Zapier/Make/Sheets/Airtable), what it updates, and how often]  
+- [Idea 2: ...]  
+
+Use concise, implementation-ready language so a data-savvy VA or analyst can build the dashboard without another meeting.  
+If something is ambiguous in the goals, state the assumption explicitly.</pre>
+      </div>
+    </section>
+
+    <section class="content-band">
+      <h2>Example output</h2>
+      <div class="example-result">- Objective: “Increase profitable MRR from self-serve plans” – growth – focus on recurring, not one-off deals.
+- KPI: “Net MRR” – Source: TAB: billing / columns: plan_name, amount, is_recurring, created_at – Visualization: line chart, 90-day window.</div>
+    </section>
+
+    <section class="channel-band">
+      <div><p class="eyebrow">More practical systems</p><h2>Get new workflows in Telegram.</h2></div>
+      <a class="button button-light" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Follow @fpromt</a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>FlowPrompt · Practical prompt engineering for real work.</span><a href="../../">Back to library</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Prompt copied</div>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="../../assets/prompt.js" defer></script>
+</body>
+</html>

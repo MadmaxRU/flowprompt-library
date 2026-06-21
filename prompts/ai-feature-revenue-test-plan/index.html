@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feature Drop → Revenue-Focused Test Plan — FlowPrompt</title>
+  <meta name="description" content="Turn an AI feature announcement into practical revenue experiments, success criteria, and warning labels.">
+  <meta name="keywords" content="prompt engineering, model intelligence, claude, chatgpt, gemini, mistral">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://madmaxru.github.io/flowprompt-library/prompts/ai-feature-revenue-test-plan/">
+  <meta property="og:title" content="Feature Drop → Revenue-Focused Test Plan">
+  <meta property="og:description" content="Turn an AI feature announcement into practical revenue experiments, success criteria, and warning labels.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://madmaxru.github.io/flowprompt-library/prompts/ai-feature-revenue-test-plan/">
+  <meta property="og:image" content="https://madmaxru.github.io/flowprompt-library/assets/robot-business.webp">
+  <link rel="icon" href="../../assets/favicon.png">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "HowTo", "name": "Feature Drop → Revenue-Focused Test Plan", "description": "Turn an AI feature announcement into practical revenue experiments, success criteria, and warning labels.", "url": "https://madmaxru.github.io/flowprompt-library/prompts/ai-feature-revenue-test-plan/", "author": {"@type": "Organization", "name": "FlowPrompt"}, "isAccessibleForFree": true}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="FlowPrompt home"><span class="brand-mark">FP</span><span>FlowPrompt</span></a>
+    <nav class="header-actions" aria-label="Primary navigation">
+      <a class="text-link" href="../../#library">Library</a>
+      <a class="button button-primary" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Join Telegram</a>
+    </nav>
+  </header>
+
+  <main class="prompt-page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Library</a> / Model Intelligence</nav>
+    <header class="prompt-page-header">
+      <p class="eyebrow">Model Intelligence</p>
+      <h1>Feature Drop → Revenue-Focused Test Plan</h1>
+      <p class="intro-lede">Turn an AI feature announcement into practical revenue experiments, success criteria, and warning labels.</p>
+      <div class="prompt-meta"><span>Claude</span><span>ChatGPT</span><span>Gemini</span><span>Mistral</span><span>Intermediate</span></div>
+    </header>
+
+    <section class="content-band">
+      <h2>Why it works</h2>
+      <p>Most people react to model news with unstructured tinkering. This system forces: - Workflow decomposition (where could this live in your pipeline?) - Role-specific experiments (marketing, design, ops) - Clear success metrics (time saved, cost, quality, or revenue) Mechanism: workflow decomposition + structured output. You paste an announcement, it outputs a test matrix you can run across ChatGPT/Claude/Gemini, Midjourney/DALL·E, or automation tools like Make/Zapier.</p>
+    </section>
+
+    <section class="content-band">
+      <h2>Copy-ready prompt</h2>
+      <div class="prompt-box">
+        <button class="copy-full" type="button" data-copy-full><i data-lucide="copy" aria-hidden="true"></i>Copy prompt</button>
+        <pre id="prompt-text">You are an AI feature evaluation lead for a small team that sells, designs, and operates with AI.
+
+Goal: Turn this AI feature announcement into a 7–14 day test plan that could realistically change revenue, margins, or delivery speed.
+
+Feature announcement:
+[PASTE FULL ANNOUNCEMENT OR BLOG POST]
+
+Team context:
+- Main offers: [describe services/products]
+- Average client/project value: [value]
+- Current AI stack: [e.g., ChatGPT+Claude+Midjourney+Make]
+- Constraints: [e.g., data privacy, budget, skill gaps]
+
+1) Extract the feature
+Summarize in &lt;=5 bullets:
+- What the feature actually does
+- Which model/tool family it’s in
+- Inputs it needs (text, images, video, data, APIs)
+- Likely strengths
+- Likely weaknesses/risks
+
+2) Map to workflows
+List 3–5 concrete use-cases for:
+- Marketing/sales
+- Design/creative
+- Operations/delivery
+
+For each use-case, specify:
+- Which existing tool/workflow it could replace or augment
+- Which model family is best to compare against (ChatGPT / Claude / Gemini / Mistral / Midjourney / DALL·E / Sora-style video / Suno-style audio / Perplexity / Make / Zapier / Sheets, etc.)
+- Privacy or data concerns to check in docs/Perplexity
+
+3) Design experiments
+Create a test plan table:
+
+Columns:
+- Test ID
+- Team role (marketing / design / ops)
+- Scenario (real client/project)
+- Tools to compare (e.g., Claude vs Gemini vs current manual)
+- Inputs needed
+- Clear success metric (e.g., time saved, cost per asset, reply rate, CTR, error rate, revision count)
+- Pass/fail threshold
+- Max time budget for this test
+
+Use 5–10 tests total, biased toward high-revenue or high-volume workflows.
+
+4) Implementation checklist
+Write a short checklist for the next 7–14 days:
+- What to set up (accounts, API keys, templates, automations)
+- What to document (prompt libraries, screenshots, Looms)
+- How to collect results (Notion, Sheets, Airtable)
+- When to decide “adopt / park / ignore”
+
+5) Output format
+Return everything in this structure:
+
+1. Feature Summary
+2. High-Impact Use-Cases (bullets by role)
+3. Test Plan (markdown table)
+4. 7–14 Day Checklist
+5. Risks &amp; “Don’t Use It For This Yet” Notes</pre>
+      </div>
+    </section>
+
+    <section class="content-band">
+      <h2>Example output</h2>
+      <div class="example-result">“Test ID M2: Marketing – compare Gemini vs Claude vs current manual for drafting 3 email variations per campaign. Metric: time to first draft + client-accepted version rate. Threshold: 30% faster with equal or better acceptance.”</div>
+    </section>
+
+    <section class="channel-band">
+      <div><p class="eyebrow">More practical systems</p><h2>Get new workflows in Telegram.</h2></div>
+      <a class="button button-light" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Follow @fpromt</a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>FlowPrompt · Practical prompt engineering for real work.</span><a href="../../">Back to library</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Prompt copied</div>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="../../assets/prompt.js" defer></script>
+</body>
+</html>

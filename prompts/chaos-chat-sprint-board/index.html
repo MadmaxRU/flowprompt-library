@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chaos Chat → Structured Sprint Board — FlowPrompt</title>
+  <meta name="description" content="Compile messy team chat into a focused sprint with outcomes, owners, dependencies, risks, and check-ins.">
+  <meta name="keywords" content="prompt engineering, business automation, claude, chatgpt, linear, notion">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://madmaxru.github.io/flowprompt-library/prompts/chaos-chat-sprint-board/">
+  <meta property="og:title" content="Chaos Chat → Structured Sprint Board">
+  <meta property="og:description" content="Compile messy team chat into a focused sprint with outcomes, owners, dependencies, risks, and check-ins.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://madmaxru.github.io/flowprompt-library/prompts/chaos-chat-sprint-board/">
+  <meta property="og:image" content="https://madmaxru.github.io/flowprompt-library/assets/robot-business.webp">
+  <link rel="icon" href="../../assets/favicon.png">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "HowTo", "name": "Chaos Chat → Structured Sprint Board", "description": "Compile messy team chat into a focused sprint with outcomes, owners, dependencies, risks, and check-ins.", "url": "https://madmaxru.github.io/flowprompt-library/prompts/chaos-chat-sprint-board/", "author": {"@type": "Organization", "name": "FlowPrompt"}, "isAccessibleForFree": true}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="FlowPrompt home"><span class="brand-mark">FP</span><span>FlowPrompt</span></a>
+    <nav class="header-actions" aria-label="Primary navigation">
+      <a class="text-link" href="../../#library">Library</a>
+      <a class="button button-primary" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Join Telegram</a>
+    </nav>
+  </header>
+
+  <main class="prompt-page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Library</a> / Business Automation</nav>
+    <header class="prompt-page-header">
+      <p class="eyebrow">Business Automation</p>
+      <h1>Chaos Chat → Structured Sprint Board</h1>
+      <p class="intro-lede">Compile messy team chat into a focused sprint with outcomes, owners, dependencies, risks, and check-ins.</p>
+      <div class="prompt-meta"><span>Claude</span><span>ChatGPT</span><span>Linear</span><span>Notion</span><span>Intermediate</span></div>
+    </header>
+
+    <section class="content-band">
+      <h2>Why it works</h2>
+      <p>This turns Claude/ChatGPT/Gemini/Mistral into a project manager that: - mines messy chat threads for tasks - forces structure: goals → backlog → sprint → owners → risks → check-ins - outputs something you can paste straight into Notion, Jira, Linear, ClickUp, or a Google Sheet Mechanism: workflow decomposition + structured output. You give it raw chat; it gives you a mini sprint board that replaces half your “sync” meetings. 📌 Tip: Run this right after a chaotic discussion in Slack/Telegram and paste the result into your sprint tool.</p>
+    </section>
+
+    <section class="content-band">
+      <h2>Copy-ready prompt</h2>
+      <div class="prompt-box">
+        <button class="copy-full" type="button" data-copy-full><i data-lucide="copy" aria-hidden="true"></i>Copy prompt</button>
+        <pre id="prompt-text">You are a pragmatic project manager for a small team.
+Goal: turn chaotic chat into a 1-week sprint board with clear owners, risks, and check-ins.
+
+Model: You are running on [Claude / ChatGPT / Gemini / Mistral]. Optimize for clarity and brevity.
+
+Context:
+- Team chat source: [paste Slack/Telegram messages or meeting notes]
+- Team members and roles: [name → role, e.g. Alice – marketing, Bob – dev, Chen – ops]
+- Sprint length: [e.g. 7 days]
+- Tool where this will be pasted: [Notion board / Jira / Linear / ClickUp / Google Sheet]
+
+Steps:
+1) Extract objectives
+   - Infer 2–4 concrete sprint goals from the chat.
+   - Phrase them as “Outcome” not “Task”.
+
+2) Decompose into tasks
+   - For each goal, list tasks using this structure:
+     - Task: [clear action]
+     - Owner: [best-fit person from team list]
+     - Due: [date within sprint window]
+     - Status: [Todo]
+     - Dependencies: [short note or “None”]
+
+3) Identify risks &amp; unknowns
+   - List 3–7 specific risks or open questions that could block the sprint.
+   - For each, assign:
+     - Risk/Unknown:
+     - Owner to resolve:
+     - Latest date to resolve:
+     - Mitigation idea:
+
+4) Define check-ins
+   - Propose a simple check-in schedule for this sprint:
+     - Asynchronous: [what gets posted, where, and when]
+     - Synchronous (if needed): [shortest useful meeting, who, and purpose]
+   - Keep this minimal; the goal is fewer meetings, more written updates.
+
+5) Output format
+   First, output a compact summary:
+   - Sprint name:
+   - Dates:
+   - 2–4 key outcomes:
+
+   Then output three sections:
+
+   A) BACKLOG (not for this sprint)
+   - Bullet list of tasks that appeared in chat but should NOT be in this sprint.
+
+   B) SPRINT TASKS (paste-friendly)
+   Use this exact table format (no extra commentary):
+
+   | Goal | Task | Owner | Due | Status | Dependencies |
+
+   C) RISKS &amp; CHECK-INS
+   - Risks:
+     - [Risk] — Owner: [Name] — Resolve by: [Date] — Mitigation: [Idea]
+   - Check-ins:
+     - [Channel] — [Cadence] — [What to post / decide]
+
+Rules:
+- Prefer fewer, clearer tasks over many tiny ones.
+- If ownership is unclear, choose the closest role and mark “(confirm owner)”.
+- If dates are missing, infer realistic ones within the sprint window and note “(assumed)”.
+- Do NOT add tasks that are not implied by the chat.
+- Keep language concise and client-ready.</pre>
+      </div>
+    </section>
+
+    <section class="content-band">
+      <h2>Example output</h2>
+      <div class="example-result">“Sprint: Landing Page Revamp (June 10–16)
+Key outcomes: ship new hero, finalize pricing section, set A/B test, deprecate old page.
+Risks: unclear final offer owner (Alice), missing dev availability (Bob), tracking not configured (Chen).
+Check-ins: async daily update in #growth; 15-min Tuesday sync only if blockers remain.”</div>
+    </section>
+
+    <section class="channel-band">
+      <div><p class="eyebrow">More practical systems</p><h2>Get new workflows in Telegram.</h2></div>
+      <a class="button button-light" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Follow @fpromt</a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>FlowPrompt · Practical prompt engineering for real work.</span><a href="../../">Back to library</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Prompt copied</div>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="../../assets/prompt.js" defer></script>
+</body>
+</html>

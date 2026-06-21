@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Investor-Grade Product Mockup Builder — FlowPrompt</title>
+  <meta name="description" content="Create realistic product mockup direction with controlled materials, lighting, scale, and negative space.">
+  <meta name="keywords" content="prompt engineering, visual &amp; video, midjourney, dall-e, stable diffusion, figma">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://madmaxru.github.io/flowprompt-library/prompts/investor-product-mockup-builder/">
+  <meta property="og:title" content="Investor-Grade Product Mockup Builder">
+  <meta property="og:description" content="Create realistic product mockup direction with controlled materials, lighting, scale, and negative space.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://madmaxru.github.io/flowprompt-library/prompts/investor-product-mockup-builder/">
+  <meta property="og:image" content="https://madmaxru.github.io/flowprompt-library/assets/robot-business.webp">
+  <link rel="icon" href="../../assets/favicon.png">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "HowTo", "name": "Investor-Grade Product Mockup Builder", "description": "Create realistic product mockup direction with controlled materials, lighting, scale, and negative space.", "url": "https://madmaxru.github.io/flowprompt-library/prompts/investor-product-mockup-builder/", "author": {"@type": "Organization", "name": "FlowPrompt"}, "isAccessibleForFree": true}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="FlowPrompt home"><span class="brand-mark">FP</span><span>FlowPrompt</span></a>
+    <nav class="header-actions" aria-label="Primary navigation">
+      <a class="text-link" href="../../#library">Library</a>
+      <a class="button button-primary" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Join Telegram</a>
+    </nav>
+  </header>
+
+  <main class="prompt-page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Library</a> / Visual &amp; Video</nav>
+    <header class="prompt-page-header">
+      <p class="eyebrow">Visual &amp; Video</p>
+      <h1>Investor-Grade Product Mockup Builder</h1>
+      <p class="intro-lede">Create realistic product mockup direction with controlled materials, lighting, scale, and negative space.</p>
+      <div class="prompt-meta"><span>Midjourney</span><span>DALL-E</span><span>Stable Diffusion</span><span>Figma</span><span>Advanced</span></div>
+    </header>
+
+    <section class="content-band">
+      <h2>Why it works</h2>
+      <p>Normal prompts describe the object and style, then pray for realism. This system treats each mockup like an investment memo: - visual constraints (materials, lighting, shadows, negative space) are specified as separate “risk controls” - shot, surface, and background are decomposed so you can reuse the structure across products and brands - a QA checklist at the end forces the model to self-audit artifacts, clutter, and brand mismatches Result: a reusable, model-agnostic prompt you can drop into Midjourney / SD / DALL·E and quickly tune per client, instead of guessing.</p>
+    </section>
+
+    <section class="content-band">
+      <h2>Copy-ready prompt</h2>
+      <div class="prompt-box">
+        <button class="copy-full" type="button" data-copy-full><i data-lucide="copy" aria-hidden="true"></i>Copy prompt</button>
+        <pre id="prompt-text">You are a senior product-visualization director creating investor-grade mockups.
+Target tools: Midjourney / Stable Diffusion / DALL·E (adapt syntax as needed).
+
+1) PRODUCT INPUT
+- Product type: [product_type]
+- Key material(s): [materials]  (e.g. brushed aluminum, matte glass, recycled kraft paper)
+- Brand mood: [brand_mood]  (e.g. minimalist tech, warm organic, playful DTC)
+- Brand colors / accents: [brand_colors]
+- Use case / context: [use_case]  (e.g. ecommerce PDP hero, Amazon listing, pitch deck slide)
+
+2) SHOT &amp; COMPOSITION
+Generate a single, concise image prompt that includes:
+- Shot type: [shot_type] (e.g. 3/4 view, front-on, top-down, macro detail)
+- Framing: product centered with generous clean negative space on [side/top/bottom] for text overlay
+- Background: [background_style] (e.g. seamless studio, soft gradient, subtle environment hint)
+- Surface: [surface_type] (e.g. satin white table, dark walnut wood, concrete slab)
+- Camera: [camera_lens] (e.g. 50mm, 85mm, slight depth of field), no distortion unless requested
+
+3) MATERIALS, LIGHTING &amp; SHADOWS
+Enforce realism:
+- Explicitly describe how each material should behave with light (glossy vs matte, rough vs smooth)
+- Lighting: [lighting_style] (e.g. soft diffused studio, single key light + soft fill, golden hour)
+- Shadows: crisp where close to object, softer as they fall off; no floating objects
+- Reflections: only when realistic for [materials] and [surface_type]; avoid plastic “CGI” look
+
+4) NEGATIVE SPACE &amp; CLUTTER CONTROL
+Include in the prompt:
+- “clean studio composition, minimal props, no busy patterns, no text, no logos, no watermarks”
+- If props are needed, limit to 1–2 on-theme elements: [optional_props] (e.g. coffee beans, foliage)
+
+5) STYLE &amp; CONSISTENCY
+- Overall style: [visual_style] (e.g. premium editorial, Apple-style product shot, cozy lifestyle)
+- Color discipline: prioritize [brand_colors]; avoid random saturated accents
+- Aspect ratio: [aspect_ratio] (e.g. 4:5 for feed, 16:9 for hero, 1:1 for marketplace)
+
+6) OUTPUT FORMAT
+Return ONLY the final prompt, no commentary, using this structure:
+
+[MODEL_TARGET] prompt:
+[full single-line image prompt here, optimized for Midjourney / SD / DALL·E syntax, 
+including product, materials, lighting, shadows, background, surface, camera, 
+negative space, style, aspect ratio, and 2–3 negative constraints at the end]
+
+7) QUICK QA CHECK (silently, before output)
+Internally verify:
+- Materials described clearly and realistically?
+- Light direction and softness specified?
+- Shadows and surface contact mentioned?
+- Negative space + clutter limits included?
+If any answer is “no”, refine the prompt before output.</pre>
+      </div>
+    </section>
+
+    <section class="content-band">
+      <h2>Example output</h2>
+      <div class="example-result">“Midjourney prompt: premium 3/4 view of [matte black wireless earbuds] on a soft satin white surface, brushed metal charging case with subtle reflections, soft diffused studio lighting from top-left, realistic contact shadows under each earbud, clean light gray seamless background with generous negative space above for text, minimal tech-editorial style, brand accent in muted electric blue highlight, 4:5 aspect ratio, clean studio composition, no extra props, no text, no logos, no watermarks, no CGI look, no over-saturation”</div>
+    </section>
+
+    <section class="channel-band">
+      <div><p class="eyebrow">More practical systems</p><h2>Get new workflows in Telegram.</h2></div>
+      <a class="button button-light" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Follow @fpromt</a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>FlowPrompt · Practical prompt engineering for real work.</span><a href="../../">Back to library</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Prompt copied</div>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="../../assets/prompt.js" defer></script>
+</body>
+</html>

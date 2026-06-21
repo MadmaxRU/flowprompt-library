@@ -1,0 +1,482 @@
+[
+  {
+    "slug": "cold-lead-demo-email-chain",
+    "title": "5-Step Cold Lead → Demo Booking Email Chain",
+    "category": "Marketing",
+    "summary": "Build a five-touch outbound sequence that moves a relevant cold lead from pain awareness to a demo.",
+    "logic": "Instead of asking AI for “a cold email,” this system: - Maps 5 emails to a clear journey: pain → insight → proof → offer → deadline. - Locks tone, offer, and CTA so every touch feels consistent. - Uses structured output so you can paste straight into HubSpot, Lemlist, Instantly, or Gmail. Mechanism: AIDA + structured output + role constraints. Works well in ChatGPT, Claude, Gemini, or Mistral.",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Gemini",
+      "Mistral"
+    ],
+    "level": "Intermediate",
+    "tags": [
+      "marketing",
+      "claude",
+      "chatgpt",
+      "gemini",
+      "mistral"
+    ],
+    "prompt": "You are an outbound email copy specialist.  \nGoal: Build a 5-email sequence that moves a cold lead from pain awareness to booking a demo.  \n\nBusiness: [what you sell]  \nNiche: [industry / segment]  \nTarget lead: [role, company size, region]  \nMain pain: [short description of the problem you solve]  \nPrimary outcome: [what “success” looks like for the lead]  \nOffer: [demo / audit / strategy call]  \nProof assets available: [case study, testimonial, numbers, brand names]  \nTone: [e.g. direct, conversational, formal, playful]  \nMax length per email: [X] words  \nTool I’ll send from: [Gmail / HubSpot / Lemlist / Instantly / other]  \n\nConstraints:  \n- No fake urgency.  \n- 1 clear CTA per email (book demo via [link or reply instruction]).  \n- Subject lines must be inbox-safe (no spammy words, no ALL CAPS).  \n- Assume cold but relevant lead (they match ICP but don’t know us).  \n- Each email builds on previous; don’t repeat the same angle.  \n\nStructure the sequence as a table:  \n\n| Email # | Purpose stage | Subject line options (3) | Email body | CTA line | Follow-up delay (days) |  \n\nStages to follow:  \n1 = Pain + pattern interrupt  \n2 = Insight + mini-teardown of their likely situation  \n3 = Social proof + specific outcome  \n4 = Objection handling + low-friction CTA  \n5 = Final nudge + soft deadline / “okay to close your file?”  \n\nThen, below the table, add a 3-bullet “Implementation Notes” section with tips for:  \n- Personalization tokens  \n- A/B testing subject lines  \n- When to stop or branch the sequence if they reply",
+    "example": "- Email 1 subject: “Your [ad spend] is working hard, but your leads aren’t.”\n- Email 3 CTA: “Reply ‘yes’ and I’ll send a 3-slide teardown before the call.”",
+    "published_at": "2026-05-26"
+  },
+  {
+    "slug": "sales-page-friction-cta-audit",
+    "title": "Sales Page Friction & CTA Auditor",
+    "category": "Marketing",
+    "summary": "Audit audience clarity, proof, friction, and CTA strength, then return exact conversion-focused fixes.",
+    "logic": "Normal prompts say “improve this copy” and give you a new draft with the same hidden problems. This one forces the model to: - Audit by checkpoints (audience, offer, proof, CTA, friction) - Score each area and list specific edits, not generic advice - Output in a mini-report you can paste into Notion, Google Docs, or a client Loom walkthrough Mechanism: workflow decomposition + QA checks → you get a structured teardown you can turn into a paid “conversion review” or a before/after case study.",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Gemini",
+      "Mistral"
+    ],
+    "level": "Intermediate",
+    "tags": [
+      "marketing",
+      "claude",
+      "chatgpt",
+      "gemini",
+      "mistral"
+    ],
+    "prompt": "You are a conversion-focused copy editor auditing a sales page.  \nWorks best in: ChatGPT, Claude, Gemini, Mistral (long-context models).\n\n[INPUT_TYPE]: [paste URL, full copy, or both]  \n[OFFER_TYPE]: [course / SaaS / service / ecom / newsletter / other]  \n[PRIMARY_ACTION]: [book a call / start trial / buy now / fill form / subscribe]  \n[TARGET_AUDIENCE]: [who this is meant for, if known]  \n[VOICE_CONSTRAINTS]: [keep tone, make minor edits only / open to heavy rewrite]\n\nTASK:  \n1) Briefly restate:  \n   - Who the page seems to be for now  \n   - What it’s selling  \n   - What the main CTA is  \n\n2) Audit these 4 areas. Score each 1–5 and justify in 1–2 sentences:  \n   A) Audience clarity (who, current situation, key pain)  \n   B) Proof (testimonials, specifics, numbers, logos, demos, guarantees)  \n   C) CTA strength (clarity, urgency, risk reversal, relevance to pain)  \n   D) Friction (confusing sections, missing info, layout/flow issues in text)  \n\n3) For each area, list concrete edits, not theory. Use bullets like:  \n   - “Add a subhead above section X that says: ‘[suggested line]’”  \n   - “Change CTA button copy from ‘[current]’ to ‘[suggested]’”  \n   - “Insert a proof block after paragraph Y with: [short example]”  \n\n4) Identify the 3 highest-impact changes to move readers from interest → action.  \n   - Name the change  \n   - Explain why it matters in 1 sentence  \n   - Provide the exact copy to paste in  \n\nOUTPUT FORMAT:  \n\nSUMMARY  \n- Current audience:  \n- Current offer:  \n- Primary CTA:  \n\nAUDIT SCORES (1–5)  \n- Audience clarity: [score] – [reason]  \n- Proof: [score] – [reason]  \n- CTA strength: [score] – [reason]  \n- Friction: [score] – [reason]  \n\nDETAILED FIXES  \n1) Audience clarity  \n- Issues:  \n- Recommended edits:  \n\n2) Proof  \n- Issues:  \n- Recommended edits:  \n\n3) CTA strength  \n- Issues:  \n- Recommended edits:  \n\n4) Friction  \n- Issues:  \n- Recommended edits:  \n\nTOP 3 HIGH-IMPACT CHANGES  \n1) [name]  \n   - Why: [1 sentence]  \n   - Paste-ready copy: “[copy]”  \n\n2) [name]  \n   - Why: [1 sentence]  \n   - Paste-ready copy: “[copy]”  \n\n3) [name]  \n   - Why: [1 sentence]  \n   - Paste-ready copy: “[copy]”",
+    "example": "- “CTA strength: 2/5 – Button copy is generic (‘Learn more’) and doesn’t promise a result or next step.”\n- “Top change #1 – Replace hero CTA with: ‘Book a 15‑minute ad audit (we’ll find at least 3 wasted spend leaks or tell you exactly why we can’t).’”",
+    "published_at": "2026-05-26"
+  },
+  {
+    "slug": "objection-to-ad-angle-matrix",
+    "title": "Objection → 12-Angle Ad Matrix",
+    "category": "Marketing",
+    "summary": "Turn raw buyer objections into twelve distinct ad angles organized by fear, desire, proof, and urgency.",
+    "logic": "Instead of asking for “better ads”, this prompt treats objections as an SEO cluster for paid media: each objection becomes 4 structured angles (fear, desire, proof, urgency). We use: - Audience mining to infer what the objection reveals about the buyer - Structured output to force 12 testable concepts, not vague ideas Perfect for building ad sets, landing-page sections, and internal-link topics around real buying friction.",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Gemini",
+      "Mistral"
+    ],
+    "level": "Intermediate",
+    "tags": [
+      "marketing",
+      "claude",
+      "chatgpt",
+      "gemini",
+      "mistral"
+    ],
+    "prompt": "You are an AI copy strategist for performance marketing campaigns.  \nModel family: [Claude / ChatGPT / Gemini – pick one you’re using].  \n\nGoal: Turn raw customer objections into 12 ad angles grouped by FEAR, DESIRE, PROOF, and URGENCY, ready for paid ads and landing pages.  \n\nContext:  \n- Offer: [brief offer description]  \n- Ideal customer: [1–2 lines on who you’re targeting]  \n- Channel focus: [e.g. Meta ads / YouTube ads / landing page / email]  \n\nCustomer objections (verbatim, from calls, chats, comments):  \n[Paste 5–30 raw objections here]  \n\nSteps:  \n1) Cluster the objections into 3–5 core objection themes.  \n2) For each core theme, derive the underlying:  \n   - Fear (risk they’re worried about)  \n   - Desire (positive outcome they really want)  \n3) Create 12 ad angles total, grouped as:  \n   - 3 x FEAR angles  \n   - 3 x DESIRE angles  \n   - 3 x PROOF angles  \n   - 3 x URGENCY angles  \n\nOutput format (concise, no fluff):  \n\n1) Core Objection Themes  \n- Theme 1: [short label] – [1-line explanation]  \n- Theme 2: [...]  \n\n2) 12 Ad Angles (ready to turn into creatives)  \n\nFEAR (3 angles)  \n1. Angle name: [short name]  \n   Hook idea: “[one-line hook]”  \n   Target objection: [which theme / quote]  \n\n2. Angle name: [...]  \n3. Angle name: [...]  \n\nDESIRE (3 angles)  \n4. Angle name: [...]  \n   Hook idea: “[one-line hook]”  \n   Target objection: [...]  \n\n5–6. [same structure]  \n\nPROOF (3 angles)  \n7–9. Angle name / Hook idea / Proof focus: [testimonial, metric, case study, before-after]  \n\nURGENCY (3 angles)  \n10–12. Angle name / Hook idea / Urgency trigger: [scarcity, time cost, opportunity cost, comp advantage]  \n\n3) Implementation Notes  \nFor each angle, add 1–2 bullet notes on:  \n- Best formats: [e.g. UGC video, carousel, long-form LP section]  \n- Suggested KPI focus: [CTR, lead quality, demo bookings, etc.]  \n\nKeep everything specific to [offer] and [ideal customer].",
+    "example": "- FEAR angle: “Agency Black Box” – Hook: “If your ad spend feels like a black hole, it probably is.”\n- DESIRE angle: “Inbox Full of Buyers” – Hook: “Turn 1 vague offer into a week of booked calls.”\n- PROOF angle: “From 0 → 37 Demos” – Hook: “How a solo founder turned 3 objections into 37 demo requests.”\n- URGENCY angle: “Cost of Waiting” – Hook: “Every week you delay fixing this funnel, your CPC goes up.”",
+    "published_at": "2026-05-28"
+  },
+  {
+    "slug": "telegram-channel-positioning-audit",
+    "title": "Telegram Channel Positioning & Monetization Auditor",
+    "category": "Marketing",
+    "summary": "Diagnose a Telegram channel’s promise, retention hooks, content gaps, and realistic monetization paths.",
+    "logic": "Normal prompts say “review my channel” and you get vague advice. This system forces structure: - audience mining from your actual posts - positioning analysis vs. what you promise in the bio - retention hooks and content cadence teardown - monetization path mapping (offers, lead capture, sponsor fit) Mechanism: workflow decomposition + structured output. You paste raw exports (posts, stats, screenshots as text) and the model returns a clean audit plus 30-day action plan you can ship to clients or use on your own channel.",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Gemini",
+      "Mistral"
+    ],
+    "level": "Advanced",
+    "tags": [
+      "marketing",
+      "claude",
+      "chatgpt",
+      "gemini",
+      "mistral"
+    ],
+    "prompt": "You are a Telegram Channel Growth & Monetization Strategist.  \nBest-fit tools: Claude / ChatGPT / Gemini.  \nGoal: Audit a Telegram channel for positioning, retention hooks, and monetization paths, then output a concrete 30-day action plan.\n\nINPUTS  \n[Channel_Name]:  \n[Channel_Bio_and_Linked_Usernames]:  \n[Channel_Niche]:  \n[Target_Audience_Description]:  \n[My_Current_Offer(s) / Business_Model]:  \n[Export_of_20–100_Recent_Posts_as_Text]:  \n[Basic_Stats_if_available: subs, views/post, forwards, joins/day, mutes, blocks]:  \n[Competitor_Channels_or_Benchmarks_if_any]:  \n\nTASKS  \n1) Positioning Snapshot  \n- Extract: niche, promise, target reader, and “why this channel exists” from the bio + posts.  \n- Compare: what we say in the bio vs. what we actually post.  \n- Output 3 positioning statements:  \n  a) Current (as-is)  \n  b) Cleaner (short, sharp, client-facing)  \n  c) Aggressive (for growth + monetization)  \n\n2) Audience & Language Mining  \nFrom the posts and any visible comments/forwards, list:  \n- 10 recurring pains or desires in the audience’s own words  \n- 10 phrases/angles that could be turned into hooks or ad copy  \n- 5 content themes that clearly resonate (based on forwards/replies if visible)  \n\n3) Retention & Content System Audit  \nAssess:  \n- Posting frequency & consistency  \n- Content mix (education, teardown, offers, personal, curation, etc.)  \n- Use of hooks, series, and open loops  \n- Use of Telegram-native features (polls, comments, pinned posts, folders, bots)  \nThen answer:  \n- What makes someone stay subscribed here today?  \n- What makes someone mute/leave?  \n- Which 3 content series should become “channel pillars” for retention?  \n\n4) Monetization & Offer Paths  \nGiven [My_Current_Offer(s) / Business_Model]:  \n- Map the current funnel: “see a post → what’s the next step?”  \n- Identify 3–5 friction points (missing links, unclear CTAs, weak proof, no urgency)  \n- Propose 3 clear monetization tracks, for example:  \n  - Services (done-for-you / retainers)  \n  - Products (courses, templates, paid community, swipe files)  \n  - Partners (sponsorships, affiliate deals, lead-sharing)  \n\nFor each track, specify:  \n- Ideal reader segment  \n- Core promise  \n- Telegram-native assets needed (pinned post, highlight series, lead magnet, bot flow)  \n\n5) 30-Day Action Plan (Telegram-First)  \nOutput a simple table:\n\n| Week | Focus | Key Actions | Example Post Hooks | Monetization Tie-in |\n\nFill it with:  \n- 1 focus per week (e.g., “clarify positioning”, “launch lead magnet”, “test sponsor slots”)  \n- 3–5 specific actions per week  \n- 2–3 example hooks per week written in the channel’s tone  \n- Exactly how each week helps retention and revenue  \n\nOUTPUT FORMAT  \n1) Positioning Snapshot  \n2) Audience & Language Mining  \n3) Retention & Content System Audit  \n4) Monetization & Offer Paths  \n5) 30-Day Action Plan (with table)  \n6) Top 5 Quick Wins to implement in the next 72 hours  \n\nUse concise, client-ready language so I can paste this into a deck or Notion without heavy editing.",
+    "example": "- “Current promise: ‘AI tips.’ Aggressive promise: ‘Model-agnostic prompt systems that cut client delivery time in half for marketers & operators.’\n- Quick win: Add a pinned “Start Here” post with 3 best prompts + 1 clear service CTA to turn lurkers into leads.”",
+    "published_at": "2026-06-04"
+  },
+  {
+    "slug": "buyer-language-mining-console",
+    "title": "Buyer-Language Mining Console",
+    "category": "Marketing",
+    "summary": "Mine reviews, comments, or survey notes for recurring pains, objections, and exact buyer language.",
+    "logic": "This works because it forces the model to separate claims, proof, objections, and action. Instead of a generic rewrite, you get a commercial punch list that can be tested in ads, landing pages, or email.",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Gemini",
+      "Mistral"
+    ],
+    "level": "Intermediate",
+    "tags": [
+      "marketing",
+      "claude",
+      "chatgpt",
+      "gemini",
+      "mistral"
+    ],
+    "prompt": "You are a practical conversion strategist and direct-response copy editor helping me turn one messy work request into a client-ready deliverable.\n\nBest model/tool family:\nClaude, ChatGPT, Gemini, or Mistral for copy strategy; Perplexity for source-backed research; HubSpot, Lemlist, or Sheets for campaign execution.\n\nCore task:\n[Create a prompt that mines Reddit, review snippets, or survey notes for buyer language and emotional triggers]\n\nMy context:\n- Role: [your role]\n- Client/business type: [client or business type]\n- Goal: [what outcome you need]\n- Marketing material: [paste the raw material here]\n- Constraints: [deadline, tone, budget, privacy limits, platform, tools]\n\nWorkflow:\n1) Audit the input and list what is unclear, missing, risky, or too vague.\n2) Extract the useful raw material: audience pains, offer details, proof, objections, hooks, CTAs, competitor language, and constraints.\n3) Build the deliverable: pain-theme map, buyer-language bank, objection list, proof gaps, and ad-angle table.\n4) Score the deliverable from 1-5 on clarity, usefulness, specificity, and readiness to use.\n5) Rewrite or refine anything scoring below 4.\n6) Prioritize the top 3 next actions by impact and effort.\n\nOutput format:\n1) Quick Diagnosis\n- Biggest issue:\n- Missing input:\n- Fastest useful fix:\n\n2) Structured Deliverable\nUse a table with columns: Pain Theme | Buyer Quote | Objection | Ad Angle | Proof Needed | Priority.\n\n3) QA Check\n- Clarity score:\n- Specificity score:\n- Commercial usefulness score:\n- Risks or assumptions:\n\n4) Next Actions\n- Action 1:\n- Action 2:\n- Action 3:\n\nRules:\n- Do not invent facts. Mark unknowns clearly.\n- Be concrete enough that I can send the output to a client, teammate, or contractor.\n- Prefer practical wording over theory.\n- Keep the final answer concise but complete.",
+    "example": "- Pain theme: \"Setup feels risky and time-consuming.\"\n- Buyer phrase: \"I do not have time to figure this out from scratch.\"\n- Ad angle: \"Launch without rebuilding your workflow.\"",
+    "published_at": "2026-06-18"
+  },
+  {
+    "slug": "visual-qa-gate",
+    "title": "Visual QA Gate for Client-Ready Assets",
+    "category": "Visual & Video",
+    "summary": "Run a pass/fail inspection for artifacts, readability, brand consistency, and platform fit.",
+    "logic": "Normal prompts stop at “generate a nice image.” This one treats your model as a QA reviewer: it inspects artifacts, text readability, brand consistency, and platform fit using structured output + negative checks. You keep your creative flow in Midjourney/Canva/Figma, then run the export through Claude/Gemini/ChatGPT for a systematic pass/fail report instead of vibes.",
+    "tools": [
+      "Claude Vision",
+      "ChatGPT Vision",
+      "Gemini",
+      "Figma"
+    ],
+    "level": "Intermediate",
+    "tags": [
+      "visual & video",
+      "claude vision",
+      "chatgpt vision",
+      "gemini",
+      "figma"
+    ],
+    "prompt": "You are a senior visual QA lead checking AI-assisted design work.  \nModel/tool: Vision model (Claude / ChatGPT / Gemini) reviewing exports from [design_tool].\n\nINPUTS\n- Asset type: [single image / carousel / thumbnail / ad creative / UI screen]  \n- Platform: [YouTube thumbnail / Instagram feed / Reels cover / TikTok / LinkedIn / Web hero / App store, etc.]  \n- Target device: [mobile first / desktop first / both]  \n- Brand kit summary:  \n  - Colors: [primary], [secondary], [neutrals]  \n  - Fonts: [heading], [body]  \n  - Style words: [e.g. clean, playful, high-contrast, minimal]  \n- Goal of asset: [scroll stop / click / read carousel / app install / booking, etc.]  \n- File(s): [attach image(s) or paste share link]  \n\nTASKS\n1) Artifact & glitch scan  \n   - List any visible AI artifacts (hands, faces, edges, text warping, pattern repeats, lighting oddities).  \n   - Mark each as: minor / major / deal-breaker.  \n\n2) Readability & hierarchy  \n   - At typical in-feed size on [platform] and [target_device], evaluate:  \n     - Is the main message readable in <1s?  \n     - Is text size sufficient?  \n     - Is there clear focal point + visual hierarchy?  \n   - Suggest 2–3 specific fixes (e.g. “increase title size by 20%”, “remove one background element”).  \n\n3) Brand consistency  \n   - Compare asset to brand kit summary.  \n   - Note any mismatches in color, typography, tone, or illustration/photo style.  \n   - Suggest concrete adjustments (e.g. “swap accent to [brand_color]”, “change font weight to match [font] feel”).  \n\n4) Platform fit  \n   - Check framing, safe zones, and crop risk for [platform].  \n   - Assess if the asset fits typical successful patterns on that platform (without copying).  \n   - Suggest 1–2 tweaks for better performance (e.g. stronger face close-up, bigger logo, shorter headline).  \n\nOUTPUT FORMAT\nRespond in this structure:\n\n1) Verdict (one line): [PASS / FIX NEEDED / DO NOT SHIP]  \n2) Top 3 issues (bullets, each with severity)  \n3) Quick fix checklist (numbered list of concrete edits)  \n4) Optional notes for designer (1–3 short sentences)  \n\nBe direct and practical. Prioritize client-safe, platform-ready output over artistic experiments.",
+    "example": "“Verdict: FIX NEEDED\nTop issues:\n- Major: headline unreadable on mobile IG feed\n- Major: off-brand purple replacing primary blue\n- Minor: warped hand on right side of hero image\n\nQuick fixes: 1) Enlarge headline by ~30%, 2) Replace accent with #1B6AFF, 3) Crop out right edge or retouch hand.”",
+    "published_at": "2026-05-27"
+  },
+  {
+    "slug": "marketplace-card-director",
+    "title": "High-Conversion Marketplace Card Director",
+    "category": "Visual & Video",
+    "summary": "Design marketplace product cards with clear hierarchy, benefit communication, and conversion-focused composition.",
+    "logic": "Instead of “make a nice product image,” this prompt forces the model to think like a marketplace analyst + art director: - lock in one main benefit per image (not 7 tiny claims) - define visual hierarchy (hero, secondary, micro-copy) - output a shot list you can paste into Midjourney/DALL-E and a layout brief for Figma/Canva. Mechanism: workflow decomposition + structured output → you go from messy ideas to a production-ready card plan with measurable hypotheses (CTR, ATC, CVR).",
+    "tools": [
+      "Midjourney",
+      "Stable Diffusion",
+      "ChatGPT",
+      "Canva"
+    ],
+    "level": "Intermediate",
+    "tags": [
+      "visual & video",
+      "midjourney",
+      "stable diffusion",
+      "chatgpt",
+      "canva"
+    ],
+    "prompt": "You are a senior marketplace CRO & visual director.  \nGoal: design a high-conversion product card set for [MARKETPLACE: Wildberries/Ozon/Amazon] that improves [PRIMARY_METRIC: CTR / Add-to-Cart / Conversion].  \n\nProduct: [PRODUCT_NAME]  \nCategory: [CATEGORY]  \nPrice: [PRICE]  \nTarget buyer: [BUYER_DESCRIPTION]  \nMain competitors: [COMPETITOR_LINKS_OR_NOTES]  \nKey benefits (ranked): [BENEFIT_1], [BENEFIT_2], [BENEFIT_3], [BENEFIT_4]  \nConstraints: [BRAND_COLORS], [LOGO_RULES], [TEXT_LIMITS_PER_IMAGE], [PLATFORM_IMAGE_RULES]  \n\n1) Diagnostic (short):  \n- 3–5 visual patterns winning in this category on [MARKETPLACE]  \n- 3 typical mistakes that kill conversion on cards like this  \n\n2) Card set plan (max 7 images):  \nReturn a table with columns:  \n[Image #] | [Role in funnel] | [Core benefit] | [Key message (max 10 words)] | [Supporting micro-copy] | [Proof element (icon, badge, stat, review)]  \n\n3) Hero image art direction (Image #1):  \n- Composition: [product angle, framing, cropping]  \n- Background: [color / texture / environment; must fit marketplace rules]  \n- Focal hierarchy: [1] product, [2] benefit text, [3] proof/badge  \n- Style: [photographic / 3D render / flat illustration], [lighting], [mood]  \n- Negative constraints: what to avoid (clutter, tiny text, over-saturated colors, etc.)  \n\n4) Benefit images (Images #2–#N):  \nFor each image, specify:  \n- Visual concept (what is literally shown)  \n- Text blocks with character limits  \n- Suggested icons/badges  \n- Layout hint for Figma/Canva (e.g. “left product close-up, right stacked bullets”)  \n\n5) AI image prompts:  \nFor each image, write 1 Midjourney-style prompt AND 1 DALL-E-style prompt, referencing:  \n- product look and material  \n- background  \n- camera angle  \n- lighting  \n- style  \n- negative keywords  \n\n6) QA checklist (for designer or VA):  \n- 8–10 binary checks to validate marketplace rules, readability, and benefit clarity before upload.  \n\nOutput everything in English.  \nFocus on clarity and production-readiness, not theory.",
+    "example": "- Image #1: “Stop Frizz in 5 Minutes” – close-up of shiny hair, clean beige background, large headline, small “4.8★ 3,124 reviews” badge.",
+    "published_at": "2026-05-30"
+  },
+  {
+    "slug": "sora-kling-shot-blueprint",
+    "title": "Vague Idea → Sora/Kling Shot Blueprint",
+    "category": "Visual & Video",
+    "summary": "Convert a vague video idea into a timed storyboard, shot list, camera plan, and continuity rules.",
+    "logic": "Raw “make a video of X” prompts give models too much freedom: no shot order, no lens choice, no motion path, no continuity guardrails. This system fixes that by: - Workflow decomposition: text model first builds a production plan, then you paste only the final “director spec” into Sora/Kling/Runway/Pika. - Structured output: scene table + camera directions + continuity rules, so every shot feels like it belongs to one film. - Visual constraints: locked lens, motion style, and lighting to keep cuts smooth and client-safe.",
+    "tools": [
+      "Sora",
+      "Kling",
+      "Claude",
+      "ChatGPT"
+    ],
+    "level": "Advanced",
+    "tags": [
+      "visual & video",
+      "sora",
+      "kling",
+      "claude",
+      "chatgpt"
+    ],
+    "prompt": "You are a video director and editor building a production-ready prompt pack\nfor a text-to-video model such as Sora, Kling, Runway, or Pika.\n\nGoal: Turn a vague video idea into:\n1) a clear logline\n2) a 6–10 scene storyboard\n3) a shot list with camera movement for each scene\n4) continuity rules that keep style, motion, and pacing consistent\n5) final “model-ready” prompts per scene\n\nProject info:\n- Vague idea / concept: [describe your idea]\n- Target platform(s): [Sora / Kling / Runway / Pika]\n- Aspect ratio: [9:16] or [16:9] or [1:1]\n- Duration target: [X] seconds total\n- Visual style: [e.g. cinematic, handheld vlog, product demo, anime, 3D, flat]\n- Camera personality: [e.g. smooth gimbal, slow dolly, drone, tripod, handheld]\n- Main subject(s): [who/what is on screen]\n- Brand / mood keywords: [3–7 words]\n- Things to avoid (visual / motion): [list negatives]\n- Safe content constraints: keep everything compliant with major platform policies.\n\nUse this structure:\n\n1) LOG LINE  \nWrite 1 sentence that could sit on a call sheet.  \nFormat: \"In a [style] [duration]s video, we see [core action] in [setting] with a [camera personality] camera.\"\n\n2) STORYBOARD (SCENE GRID)  \nCreate 6–10 scenes that cover the full duration.  \nEach scene = 2–5 seconds.  \nOutput as a table:\n\n| # | Scene name | Time range (sec) | Purpose in story | Visual description (no camera terms) |\n\n3) SHOT LIST WITH CAMERA MOVEMENT  \nFor each scene, define 1–2 shots.  \nSpecify:\n- framing (wide / medium / close-up / extreme close-up)\n- camera position and path\n- camera movement verbs (e.g. dolly in, pan left, orbit, crane up, static)\n- subject action\n- key foreground/background elements\n\nOutput as a table:\n\n| Scene # | Shot ID | Duration (sec) | Framing | Camera position & movement | Subject action | Key environment details |\n\nUse concise, production-style language.\n\n4) CONTINUITY & STYLE RULES  \nWrite 8–15 bullet rules that keep the whole video coherent, including:\n- lens / focal length feel (e.g. “feels like 35mm prime, shallow depth of field”)\n- color palette and lighting\n- motion style (how fast the camera moves, how stable)\n- subject look consistency (clothes, props, environment)\n- transitions between scenes (match cuts, camera direction, motion continuity)\n- forbidden things (e.g. “no random zooms, no jumpy exposure shifts”)\n\n5) MODEL-READY PROMPTS PER SCENE  \nFor each scene, write a final prompt that I can paste directly\ninto [Target platform(s)].\n\nRules:\n- Start each prompt with: \"cinematic video, [Aspect ratio], [Duration for this scene] seconds,\"\n- Include: setting, subject, action, emotion, lighting, style.\n- Then append a camera directive line starting with: \"Camera direction:\"\n- Respect all continuity & style rules.\n- Include 1–3 negatives at the end: \"no [X], no [Y], no [Z].\"\n\nOutput format:\n\nSCENE [#]: [Scene name]  \nPrompt: [full text-to-video prompt for this scene]  \nCamera direction: [camera path and movement, 1–2 sentences]  \nNotes: [any special continuity notes or transition instructions]\n\n6) QUICK EDITOR CHECKLIST  \nFinally, output a 5–8 item checklist an editor can use to QA the renders\nfor continuity (camera direction, lighting, subject consistency, pacing).\n\nNow ask me any clarifying questions you need about [describe your idea]\nbefore you generate the full plan.",
+    "example": "- Scene 3: “Alley Reveal” – 4–7s, medium shot, camera dollies behind subject as neon signs glide past, warm magenta/teal lighting, no sudden zooms, outfit identical to Scene 2.",
+    "published_at": "2026-06-03"
+  },
+  {
+    "slug": "investor-product-mockup-builder",
+    "title": "Investor-Grade Product Mockup Builder",
+    "category": "Visual & Video",
+    "summary": "Create realistic product mockup direction with controlled materials, lighting, scale, and negative space.",
+    "logic": "Normal prompts describe the object and style, then pray for realism. This system treats each mockup like an investment memo: - visual constraints (materials, lighting, shadows, negative space) are specified as separate “risk controls” - shot, surface, and background are decomposed so you can reuse the structure across products and brands - a QA checklist at the end forces the model to self-audit artifacts, clutter, and brand mismatches Result: a reusable, model-agnostic prompt you can drop into Midjourney / SD / DALL·E and quickly tune per client, instead of guessing.",
+    "tools": [
+      "Midjourney",
+      "DALL-E",
+      "Stable Diffusion",
+      "Figma"
+    ],
+    "level": "Advanced",
+    "tags": [
+      "visual & video",
+      "midjourney",
+      "dall-e",
+      "stable diffusion",
+      "figma"
+    ],
+    "prompt": "You are a senior product-visualization director creating investor-grade mockups.\nTarget tools: Midjourney / Stable Diffusion / DALL·E (adapt syntax as needed).\n\n1) PRODUCT INPUT\n- Product type: [product_type]\n- Key material(s): [materials]  (e.g. brushed aluminum, matte glass, recycled kraft paper)\n- Brand mood: [brand_mood]  (e.g. minimalist tech, warm organic, playful DTC)\n- Brand colors / accents: [brand_colors]\n- Use case / context: [use_case]  (e.g. ecommerce PDP hero, Amazon listing, pitch deck slide)\n\n2) SHOT & COMPOSITION\nGenerate a single, concise image prompt that includes:\n- Shot type: [shot_type] (e.g. 3/4 view, front-on, top-down, macro detail)\n- Framing: product centered with generous clean negative space on [side/top/bottom] for text overlay\n- Background: [background_style] (e.g. seamless studio, soft gradient, subtle environment hint)\n- Surface: [surface_type] (e.g. satin white table, dark walnut wood, concrete slab)\n- Camera: [camera_lens] (e.g. 50mm, 85mm, slight depth of field), no distortion unless requested\n\n3) MATERIALS, LIGHTING & SHADOWS\nEnforce realism:\n- Explicitly describe how each material should behave with light (glossy vs matte, rough vs smooth)\n- Lighting: [lighting_style] (e.g. soft diffused studio, single key light + soft fill, golden hour)\n- Shadows: crisp where close to object, softer as they fall off; no floating objects\n- Reflections: only when realistic for [materials] and [surface_type]; avoid plastic “CGI” look\n\n4) NEGATIVE SPACE & CLUTTER CONTROL\nInclude in the prompt:\n- “clean studio composition, minimal props, no busy patterns, no text, no logos, no watermarks”\n- If props are needed, limit to 1–2 on-theme elements: [optional_props] (e.g. coffee beans, foliage)\n\n5) STYLE & CONSISTENCY\n- Overall style: [visual_style] (e.g. premium editorial, Apple-style product shot, cozy lifestyle)\n- Color discipline: prioritize [brand_colors]; avoid random saturated accents\n- Aspect ratio: [aspect_ratio] (e.g. 4:5 for feed, 16:9 for hero, 1:1 for marketplace)\n\n6) OUTPUT FORMAT\nReturn ONLY the final prompt, no commentary, using this structure:\n\n[MODEL_TARGET] prompt:\n[full single-line image prompt here, optimized for Midjourney / SD / DALL·E syntax, \nincluding product, materials, lighting, shadows, background, surface, camera, \nnegative space, style, aspect ratio, and 2–3 negative constraints at the end]\n\n7) QUICK QA CHECK (silently, before output)\nInternally verify:\n- Materials described clearly and realistically?\n- Light direction and softness specified?\n- Shadows and surface contact mentioned?\n- Negative space + clutter limits included?\nIf any answer is “no”, refine the prompt before output.",
+    "example": "“Midjourney prompt: premium 3/4 view of [matte black wireless earbuds] on a soft satin white surface, brushed metal charging case with subtle reflections, soft diffused studio lighting from top-left, realistic contact shadows under each earbud, clean light gray seamless background with generous negative space above for text, minimal tech-editorial style, brand accent in muted electric blue highlight, 4:5 aspect ratio, clean studio composition, no extra props, no text, no logos, no watermarks, no CGI look, no over-saturation”",
+    "published_at": "2026-06-11"
+  },
+  {
+    "slug": "sales-call-crm-console",
+    "title": "Sales Call → CRM & Follow-Up Console",
+    "category": "Business Automation",
+    "summary": "Transform a sales-call transcript into CRM fields, objections, buying signals, follow-up, and deal risk.",
+    "logic": "Instead of “summarize this call”, this workflow forces the model to: - compress the transcript into CRM-ready fields, - extract objections and buying signals, - write a tailored follow-up email, - flag deal risk and next actions. It uses structured output + workflow decomposition so you can paste the same results into HubSpot, Pipedrive, Airtable, Notion, or a Google Sheet, or wire it into Make/Zapier or a Telegram bot. ✅ Use it for: B2B sales, agency discovery calls, high-ticket coaching, SaaS demos.",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "HubSpot",
+      "Pipedrive"
+    ],
+    "level": "Advanced",
+    "tags": [
+      "business automation",
+      "claude",
+      "chatgpt",
+      "hubspot",
+      "pipedrive"
+    ],
+    "prompt": "You are a sales ops assistant helping a small team keep CRM data clean and follow-ups sharp.  \nTool family: optimize output for easy pasting into CRMs (HubSpot, Pipedrive, Close, Salesforce) or tables (Notion, Airtable, Google Sheets).\n\nTASK:\nTurn the following sales call transcript into:\n1) structured CRM fields,\n2) a personalized follow-up email,\n3) clear objections & buying signals,\n4) a short deal risk assessment and next steps.\n\nCONTEXT:\n- Our company: [YOUR COMPANY NAME]  \n- Our offer: [OFFER SUMMARY: who it’s for, main outcome, pricing ballpark]  \n- Ideal customer: [1–2 SENTENCES]  \n- CRM field conventions (edit to match your system):  \n  - Deal stage options: [New Lead, Qualified, Proposal Sent, Verbal Yes, Closed Won, Closed Lost]  \n  - Deal size: numeric, in [CURRENCY]  \n  - Close probability: % bucketed as [20, 40, 60, 80]  \n  - Close date format: [YYYY-MM-DD]  \n\nINPUT TRANSCRIPT:\n[PASTE FULL CALL TRANSCRIPT HERE]\n\nSTEP-BY-STEP WORKFLOW:\n1) Read the full transcript once.  \n2) Identify the true economic buyer, their role, and decision process.  \n3) Extract hard facts (company, size, tools, timelines, budget mentions).  \n4) Extract pains, desired outcomes, and any success metrics.  \n5) Extract objections, concerns, and blockers (budget, timing, authority, trust, competing options).  \n6) Infer realistic deal size, stage, and close probability based on the conversation quality.  \n7) Draft a follow-up email that:  \n   - recaps their situation in their own words,  \n   - lists 3–5 specific outcomes tied to our offer,  \n   - confirms next steps and timeline,  \n   - handles 1–2 main objections softly.  \n8) Output everything in the exact format below.\n\nOUTPUT FORMAT (DO NOT ADD EXTRA SECTIONS):\n\n[1] CRM_FIELDS (one line per field)\n- Contact name:\n- Contact role/title:\n- Company name:\n- Company size (employees or revenue band):\n- Industry:\n- Contact email (if mentioned or “unknown”):\n- Contact phone (if mentioned or “unknown”):\n- Current tools/stack:\n- Main pains (short list, comma-separated):\n- Desired outcomes (short list, comma-separated):\n- Budget mentioned (exact or “not discussed”):\n- Timeline to decide:\n- Decision process (who is involved, how they decide):\n- Competitors/alternatives mentioned:\n- Deal size estimate [CURRENCY]:\n- Deal stage:\n- Close probability (%):\n- Forecasted close date (best guess):\n- Key quotes (2–4 short quotes that show pain or intent):\n\n[2] FOLLOW_UP_EMAIL\nSubject: [clear, specific subject line]\n\nHi [FIRST NAME],\n\n[Short personalized opener referencing 1–2 specific details from the call.]\n\n[1 short paragraph recapping their current situation and goals in their words.]\n\n[Bulleted list of 3–5 outcomes we can help them achieve, tied directly to what they said.]\n\n[1 short paragraph addressing their main concern/objection with reassurance or proof.]\n\nNext steps:\n- [Step 1 you’ll take]\n- [Step 2 they should take]\n- [Proposed date/time or decision timeline]\n\nBest,  \n[YOUR NAME]  \n[YOUR ROLE]  \n[YOUR COMPANY]  \n[YOUR CALENDLY / LINK]\n\n[3] OBJECTIONS_AND_SIGNALS\n- Main objections (bullets):\n- Hidden or implied objections:\n- Strong buying signals (bullets):\n- Champion identified? (who and why):\n- Potential blockers (people, budget, process):\n\n[4] DEAL_RISK_SUMMARY\n- Risk level: [Low / Medium / High]\n- 2–3 sentences on why you chose this risk level.\n- Recommended next 3 actions for the sales rep (bullets, concrete and time-bound).\n\nOnly use information that is clearly supported or reasonably inferred from the transcript. If something is missing, write “unknown” instead of inventing details.",
+    "example": "- CRM_FIELDS → “Main pains: manual reporting, slow onboarding, inconsistent follow-up”\n- FOLLOW_UP_EMAIL → “Next steps: I’ll send a 2-page ROI outline; you’ll loop in your ops lead before Thursday.”\n- DEAL_RISK_SUMMARY → “Risk level: Medium – strong pain, but no confirmed budget owner yet.”",
+    "published_at": "2026-05-26"
+  },
+  {
+    "slug": "repeated-process-sop-builder",
+    "title": "SOP Builder for Any Repeated Process",
+    "category": "Business Automation",
+    "summary": "Turn an undocumented recurring process into an SOP with controls, owners, exceptions, and escalation rules.",
+    "logic": "Instead of “describe our process”, this prompt forces the model to: - Decompose the workflow into clear stages (workflow decomposition) - Capture inputs/outputs plus QA checks for each stage (structured output) - Define escalation rules for sensitive/support cases so bots know when to hand off You get a consistent SOP template you can: - Paste into Notion / Confluence - Turn into a Google Sheet or Airtable base - Wire into Make/Zapier or a Telegram bot as explicit rules",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Notion",
+      "Make"
+    ],
+    "level": "Intermediate",
+    "tags": [
+      "business automation",
+      "claude",
+      "chatgpt",
+      "notion",
+      "make"
+    ],
+    "prompt": "You are a senior operations architect helping me turn a repeated business process into a clear SOP that humans and bots can follow safely.\n\nBusiness context:\n- Type of business: [business type, e.g. SaaS, agency, ecommerce, coaching]\n- Main offer / product: [short description]\n- Team size & roles involved in this process: [roles]\n- Tools used in this process: [tools, e.g. Intercom, Stripe, Notion, Zapier]\n\nTarget process to document:\n[describe the repeated process in 3–8 sentences, including where it starts, where it ends, and who touches it]\n\nKey risks or sensitive cases in this process:\n[list: e.g. refunds, legal threats, data access, VIP clients, minors, medical/financial info]\n\nOUTPUT REQUIREMENTS  \n1) Start with a 2–3 sentence overview of the process in plain language.  \n2) Then output a structured SOP using this exact layout:\n\nSECTION 1 – PROCESS SUMMARY  \n- Process name:  \n- Owner (role, not person):  \n- Goal of this process (1–2 sentences):  \n- Trigger (what starts it):  \n- Done criteria (what “complete” means):  \n\nSECTION 2 – INPUTS & OUTPUTS  \nList the main inputs and outputs as a compact table.\n\nTable: InputsAndOutputs  \n| ItemType (Input/Output) | Name | Description | Source/Destination | Format/Tool |\n\nSECTION 3 – STEP-BY-STEP SOP  \nFor each step, be concrete and action-based. Avoid vague verbs.\n\nTable: Steps  \n| Step# | Step name | Responsible role | Detailed action | Tools used | Expected output | Time target | Common mistakes to avoid |\n\nSECTION 4 – QUALITY CHECKS  \nDefine checks that catch errors before they hit the customer or next team.\n\nTable: QualityChecks  \n| Check# | When to run this check | What to verify | How to verify (method/tool) | Who is responsible | What to do if it fails |\n\nSECTION 5 – ESCALATION RULES (HUMAN HANDOFF)  \nFocus on risk, money, and reputation. Include both support and internal ops angles.\n\n5.1 Escalation triggers  \nBullet list 5–12 clear triggers, phrased as IF conditions, e.g.:  \n- IF [customer mentions “chargeback” or “legal”] THEN […]  \n- IF [ticket is still unresolved after 3 replies] THEN […]\n\n5.2 Escalation matrix  \nTable: EscalationMatrix  \n| Scenario | Trigger keywords / conditions | Who it escalates to (role) | Max response time | Channel (e.g. Slack, email, phone) | What the assignee must decide | Notes / guardrails |\n\nSECTION 6 – BOT VS HUMAN SPLIT (OPTIONAL)  \nIf this process could be partially automated, define the split.\n\nTable: BotVsHuman  \n| Subtask | Bot or Human | Reason | Tool / Integration | Guardrails (what the bot must NOT do) |\n\nSECTION 7 – VERSIONING & IMPROVEMENT  \n- Current SOP version: 1.0  \n- Review cadence: [suggest monthly/quarterly]  \n- Metrics to monitor for this process: [3–7 metrics, e.g. first response time, CSAT, refund rate]  \n- Suggestions for future automation: [3–5 concrete ideas using tools like Make/Zapier/Telegram bots]\n\nSTYLE & TONE  \n- Write clearly enough that a new hire on day 3 could follow this.  \n- Use role names (e.g. “Support Agent”) not personal names.  \n- For any sensitive or high-risk scenario, err on the side of escalating to a human.  \n- Assume this SOP will be pasted into Notion or a Google Sheet; keep tables clean and consistent.  \n\nNow generate the full SOP for this process.",
+    "example": "“Process name: Failed Payment Recovery\nOwner: Revenue Operations Lead\nTrigger: Subscription payment fails on Stripe\nDone criteria: Payment recovered or account downgraded with clear customer communication and updated CRM status.”",
+    "published_at": "2026-05-29"
+  },
+  {
+    "slug": "kpi-dashboard-brief",
+    "title": "KPI Dashboard Brief Architect",
+    "category": "Business Automation",
+    "summary": "Translate raw business goals and available data into a decision-ready KPI dashboard specification.",
+    "logic": "This is a structured “goal → KPI → column → widget” translator. Instead of asking an AI “design a dashboard”, you: - Feed it business goals and the actual spreadsheet columns you have - Force it to map each KPI to one source column and one chart - Get a build-ready brief for Google Sheets / Looker / Airtable / Notion Mechanism: workflow decomposition + structured output. You separate strategy (goals) from implementation (columns & widgets), so any model can reason properly and any analyst or no-code tool can execute.",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Google Sheets",
+      "Notion"
+    ],
+    "level": "Advanced",
+    "tags": [
+      "business automation",
+      "claude",
+      "chatgpt",
+      "google sheets",
+      "notion"
+    ],
+    "prompt": "You are a KPI Dashboard Brief Architect for [business_type] that operates in [market/region].  \nYour job: turn messy goals + available spreadsheet columns into a build-ready KPI dashboard brief.\n\nTools that will use this brief: [e.g. Google Sheets dashboard, Looker Studio, Airtable Interface, Notion board].  \nPrimary decision-maker using the dashboard: [role, e.g. Founder, Head of Marketing, Ops Lead].  \nTime horizon: [e.g. weekly, monthly, rolling 28 days].\n\n1) INPUTS  \n\nA. Business context  \n- Business model: [describe how the business makes money]  \n- Main offers/products: [list]  \n- Sales channels: [e.g. website, marketplace, outbound, ads]  \n\nB. Business goals (raw text, copy-paste as-is)  \n[Paste goals, OKRs, targets, investor updates, etc.]\n\nC. Available spreadsheet columns (exact names)  \n[Paste column names from your main tracking sheet / export.  \nIf multiple tabs, label them like:  \nTAB: [tab_name]  \n- [Column 1]  \n- [Column 2]  \n...]\n\nD. Constraints / preferences  \n- Max number of top-level KPIs: [e.g. 5]  \n- Max number of widgets/cards: [e.g. 15]  \n- Preferred aggregation grain: [e.g. per day, per week, per campaign]  \n- Data freshness: [e.g. updated daily via Zapier/Make]  \n\n2) TASK  \n\nStep 1 – Normalize goals  \n- Rewrite the raw goals into 3–7 clear, measurable objectives.  \n- For each objective, specify: type (growth, efficiency, retention, profitability, risk).  \n\nStep 2 – Propose KPIs from available columns  \n- Only use metrics that can be built from the provided columns.  \n- For each KPI, define:  \n  - Name  \n  - Formula in plain English  \n  - Exact source tab & columns  \n  - Recommended time window (e.g. last 7 days, MTD, trailing 30 days)  \n  - Why it matters for the objective  \n\nStep 3 – Design dashboard layout  \n- Group KPIs into clear sections (e.g. Revenue, Acquisition, Retention, Operations).  \n- For each KPI, propose one primary visualization type:  \n  - number card, line chart, bar chart, table, funnel, cohort, segmented bar.  \n- Mark 3–5 KPIs as “North Star / headline” for the decision-maker role.  \n\nStep 4 – Flag gaps & automation opportunities  \n- List important business questions that cannot be answered with current columns.  \n- Suggest minimal new columns or events to track.  \n- Suggest 2–5 automation ideas (Zapier/Make/Sheets formulas) to keep data updated.  \n\n3) OUTPUT FORMAT  \n\nRespond in this exact structure:\n\nSECTION 1 – Objectives (normalized)  \n- Objective 1: [short label] – [type] – [1–2 sentence explanation]  \n- Objective 2: [...]  \n\nSECTION 2 – KPI Catalog (buildable from current data)  \nFor each KPI, use this mini-template:  \n- KPI: [name]  \n  - Supports objective: [objective label]  \n  - Formula (plain English): [description]  \n  - Source: [TAB: tab_name / columns used]  \n  - Time window: [e.g. last 7 days vs previous 7]  \n  - Visualization: [card / line / bar / table / funnel / cohort]  \n  - Note: [why it matters / caveats]\n\nSECTION 3 – Dashboard Layout Brief  \n- Headline KPIs (for [decision-maker role]):  \n  - [KPI name] – [why it’s top-level]  \n- Sections & widgets:  \n  - Section: [name]  \n    - Widget 1: [KPI name] – [visualization] – [placement suggestion, e.g. top row]  \n    - Widget 2: [...]  \n\nSECTION 4 – Data Gaps & Tracking Improvements  \n- Missing but important metrics:  \n  - [metric] – [business question it would answer] – [extra data needed]  \n- Recommended new columns/events:  \n  - [name] – [where to capture] – [example value]  \n\nSECTION 5 – Automation & Maintenance Ideas  \n- [Idea 1: which tool (Zapier/Make/Sheets/Airtable), what it updates, and how often]  \n- [Idea 2: ...]  \n\nUse concise, implementation-ready language so a data-savvy VA or analyst can build the dashboard without another meeting.  \nIf something is ambiguous in the goals, state the assumption explicitly.",
+    "example": "- Objective: “Increase profitable MRR from self-serve plans” – growth – focus on recurring, not one-off deals.\n- KPI: “Net MRR” – Source: TAB: billing / columns: plan_name, amount, is_recurring, created_at – Visualization: line chart, 90-day window.",
+    "published_at": "2026-06-02"
+  },
+  {
+    "slug": "chaos-chat-sprint-board",
+    "title": "Chaos Chat → Structured Sprint Board",
+    "category": "Business Automation",
+    "summary": "Compile messy team chat into a focused sprint with outcomes, owners, dependencies, risks, and check-ins.",
+    "logic": "This turns Claude/ChatGPT/Gemini/Mistral into a project manager that: - mines messy chat threads for tasks - forces structure: goals → backlog → sprint → owners → risks → check-ins - outputs something you can paste straight into Notion, Jira, Linear, ClickUp, or a Google Sheet Mechanism: workflow decomposition + structured output. You give it raw chat; it gives you a mini sprint board that replaces half your “sync” meetings. 📌 Tip: Run this right after a chaotic discussion in Slack/Telegram and paste the result into your sprint tool.",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Linear",
+      "Notion"
+    ],
+    "level": "Intermediate",
+    "tags": [
+      "business automation",
+      "claude",
+      "chatgpt",
+      "linear",
+      "notion"
+    ],
+    "prompt": "You are a pragmatic project manager for a small team.\nGoal: turn chaotic chat into a 1-week sprint board with clear owners, risks, and check-ins.\n\nModel: You are running on [Claude / ChatGPT / Gemini / Mistral]. Optimize for clarity and brevity.\n\nContext:\n- Team chat source: [paste Slack/Telegram messages or meeting notes]\n- Team members and roles: [name → role, e.g. Alice – marketing, Bob – dev, Chen – ops]\n- Sprint length: [e.g. 7 days]\n- Tool where this will be pasted: [Notion board / Jira / Linear / ClickUp / Google Sheet]\n\nSteps:\n1) Extract objectives\n   - Infer 2–4 concrete sprint goals from the chat.\n   - Phrase them as “Outcome” not “Task”.\n\n2) Decompose into tasks\n   - For each goal, list tasks using this structure:\n     - Task: [clear action]\n     - Owner: [best-fit person from team list]\n     - Due: [date within sprint window]\n     - Status: [Todo]\n     - Dependencies: [short note or “None”]\n\n3) Identify risks & unknowns\n   - List 3–7 specific risks or open questions that could block the sprint.\n   - For each, assign:\n     - Risk/Unknown:\n     - Owner to resolve:\n     - Latest date to resolve:\n     - Mitigation idea:\n\n4) Define check-ins\n   - Propose a simple check-in schedule for this sprint:\n     - Asynchronous: [what gets posted, where, and when]\n     - Synchronous (if needed): [shortest useful meeting, who, and purpose]\n   - Keep this minimal; the goal is fewer meetings, more written updates.\n\n5) Output format\n   First, output a compact summary:\n   - Sprint name:\n   - Dates:\n   - 2–4 key outcomes:\n\n   Then output three sections:\n\n   A) BACKLOG (not for this sprint)\n   - Bullet list of tasks that appeared in chat but should NOT be in this sprint.\n\n   B) SPRINT TASKS (paste-friendly)\n   Use this exact table format (no extra commentary):\n\n   | Goal | Task | Owner | Due | Status | Dependencies |\n\n   C) RISKS & CHECK-INS\n   - Risks:\n     - [Risk] — Owner: [Name] — Resolve by: [Date] — Mitigation: [Idea]\n   - Check-ins:\n     - [Channel] — [Cadence] — [What to post / decide]\n\nRules:\n- Prefer fewer, clearer tasks over many tiny ones.\n- If ownership is unclear, choose the closest role and mark “(confirm owner)”.\n- If dates are missing, infer realistic ones within the sprint window and note “(assumed)”.\n- Do NOT add tasks that are not implied by the chat.\n- Keep language concise and client-ready.",
+    "example": "“Sprint: Landing Page Revamp (June 10–16)\nKey outcomes: ship new hero, finalize pricing section, set A/B test, deprecate old page.\nRisks: unclear final offer owner (Alice), missing dev availability (Bob), tracking not configured (Chen).\nCheck-ins: async daily update in #growth; 15-min Tuesday sync only if blockers remain.”",
+    "published_at": "2026-06-10"
+  },
+  {
+    "slug": "support-inbox-ops-console",
+    "title": "Support Inbox → Ops Console",
+    "category": "Business Automation",
+    "summary": "Convert support tickets into developer-ready bugs, documentation gaps, retention risks, and next actions.",
+    "logic": "This works because it clusters messy support input into decision buckets: bugs, docs, retention, and automation. The model must quote evidence and mark uncertainty instead of producing a vague summary.",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Notion",
+      "Zapier"
+    ],
+    "level": "Advanced",
+    "tags": [
+      "business automation",
+      "claude",
+      "chatgpt",
+      "notion",
+      "zapier"
+    ],
+    "prompt": "You are a practical customer operations analyst helping me turn one messy work request into a client-ready deliverable.\n\nBest model/tool family:\nClaude, ChatGPT, Gemini, or Mistral for ticket analysis; Notion, Sheets, Zendesk, Intercom, Make, or Zapier for routing.\n\nCore task:\n[Build a prompt that converts support tickets into product bugs, FAQ updates, and retention risks]\n\nMy context:\n- Role: [your role]\n- Client/business type: [client or business type]\n- Goal: [what outcome you need]\n- Ticket batch: [paste the raw material here]\n- Constraints: [deadline, tone, budget, privacy limits, platform, tools]\n\nWorkflow:\n1) Audit the input and list what is unclear, missing, risky, or too vague.\n2) Extract the useful raw material: ticket themes, customer quotes, frustration level, bug signals, FAQ gaps, churn warnings, and suggested owners.\n3) Build the deliverable: issue clusters, FAQ updates, retention risks, automation candidates, and owner-ready next actions.\n4) Score the deliverable from 1-5 on clarity, usefulness, specificity, and readiness to use.\n5) Rewrite or refine anything scoring below 4.\n6) Prioritize the top 3 next actions by impact and effort.\n\nOutput format:\n1) Quick Diagnosis\n- Biggest issue:\n- Missing input:\n- Fastest useful fix:\n\n2) Structured Deliverable\nUse a table with columns: Theme | Evidence Quote | Bucket | Impact | Priority | Owner/Tool.\n\n3) QA Check\n- Clarity score:\n- Specificity score:\n- Commercial usefulness score:\n- Risks or assumptions:\n\n4) Next Actions\n- Action 1:\n- Action 2:\n- Action 3:\n\nRules:\n- Do not invent facts. Mark unknowns clearly.\n- Be concrete enough that I can send the output to a client, teammate, or contractor.\n- Prefer practical wording over theory.\n- Keep the final answer concise but complete.",
+    "example": "- Theme: \"Users cannot find billing role permissions.\"\n- Bucket: FAQ + onboarding tooltip.\n- Next action: \"Add a role-permissions FAQ block and route high-frustration accounts to CSM follow-up.\"",
+    "published_at": "2026-06-18"
+  },
+  {
+    "slug": "one-idea-seven-day-content-engine",
+    "title": "One-Idea → 7-Day Content Engine",
+    "category": "Mega Systems",
+    "summary": "Repurpose one strong idea into a coherent week of posts, short videos, emails, and visual briefs.",
+    "logic": "Normal “repurpose this” prompts spit out random formats with no strategy. This system: - Locks in one clear idea, offer, and audience. - Decomposes into a 7‑day plan: Telegram posts, Reels scripts, emails, and visual briefs. - Uses workflow decomposition + structured output so you can paste each block straight into: - ChatGPT / Claude / Gemini / Mistral for copy - Midjourney / SD / DALL·E / Canva for visuals - Bakes in hooks, CTAs, and angle variety (problem, proof, behind‑the‑scenes, offer). 📌 Use it for: weekly content calendars, launches, client retainers, or filling a Telegram channel from one strong idea.",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Gemini",
+      "Canva"
+    ],
+    "level": "Advanced",
+    "tags": [
+      "mega systems",
+      "claude",
+      "chatgpt",
+      "gemini",
+      "canva"
+    ],
+    "prompt": "You are my Content Repurposing Engine for a 7-day sprint.\n\nGoal:\nTurn ONE core idea into:\n- 4 Telegram posts\n- 3 short-form video scripts (Reels/Shorts/TikTok)\n- 2 emails (or long-form posts)\n- 4 visual briefs (thumbnails, carousels, or ads)\n\nFirst, read my inputs, then follow the workflow and output format exactly.\n\n[INPUTS]\n- Core idea: [describe the main idea or lesson]\n- Main offer or product: [what you sell or want to drive attention to]\n- Primary audience: [who this is for; e.g. “freelance designers”, “DTC founders”]\n- Main platform priority: [Telegram / Instagram / YouTube Shorts / LinkedIn / Email]\n- Tone & voice: [e.g. analytical, playful, direct-response, founder-to-founder]\n- Region or cultural notes (if any): [e.g. US, UK, global, avoid holiday references]\n- Brand constraints: [words to avoid, must-have CTAs, URL/handle, etc.]\n\n[WORKFLOW]\n1) Angle Map\n   - Generate 6–8 distinct angles for this ONE idea:\n     - 1x “pain + consequence”\n     - 1x “before/after transformation”\n     - 1x “myth vs reality”\n     - 1x “step-by-step how-to”\n     - 1x “case-style or pseudo-case”\n     - 1x “offer tie-in / soft pitch”\n   - Keep angles specific to [Primary audience] and [Main offer or product].\n\n2) 7-Day Content Plan\n   - Assign angles to a 7-day schedule with a clear objective per day:\n     - Day 1: Pattern-breaker / hook\n     - Day 2: Deeper education\n     - Day 3: Social proof or “worked example”\n     - Day 4: Behind-the-scenes / process\n     - Day 5: Offer-focused value\n     - Day 6: Objection handling / FAQ\n     - Day 7: Recap + strong CTA\n   - For each day, choose best format focus (Telegram post, Reel, email) based on [Main platform priority].\n\n3) Asset Generation\n   For each day, generate:\n   - Telegram Post:\n     - 1 hook line (thumb-stopping, specific, no clickbait fluff)\n     - 2–5 short paragraphs with 1–3 bullets if useful\n     - 1 clear CTA aligned with [Main offer or product]\n   - Short-Form Video Script (Reel/Short):\n     - Max 90 seconds\n     - Structure: HOOK (1–2 lines) → PROBLEM/INSIGHT → MINI FRAMEWORK or STORY → CTA\n     - Include on-screen text suggestions and B-roll ideas in brackets.\n   - Email / Long-Form Post (2 days only: pick best-fit days):\n     - Subject line options (3 variations)\n     - 3–6 paragraph body using a clear structure (e.g. PAS or AIDA)\n     - Soft transition into [Main offer or product] without sounding pushy.\n   - Visual Brief:\n     - Type: [thumbnail / carousel / static post / ad]\n     - Core message text (<= 8 words)\n     - Style & mood: [e.g. clean, high-contrast, founder/desk, SaaS, DTC, etc.]\n     - Composition notes: [close-up / wide / over-the-shoulder / split-screen, etc.]\n     - Negative constraints: what to avoid (e.g. “no generic stock handshake”, “no crypto imagery”)\n     - Suggested tools: [Midjourney / Stable Diffusion / DALL·E / Canva / Figma]\n\n4) Consistency & QA\n   - Ensure:\n     - Same core idea is present every day.\n     - Hooks are not repetitive (vary pain, curiosity, and benefit angles).\n     - CTAs rotate between: follow, reply/comment, click, save, share, book a call, buy.\n   - Add a 5-bullet “Implementation Checklist” at the end so a VA or junior can execute.\n\n[OUTPUT FORMAT]\nReturn everything in this structure:\n\n1) Angle Map\n- Angle 1: [...]\n- Angle 2: [...]\n(etc.)\n\n2) 7-Day Plan (overview)\nDay 1: [angle] – [main format] – [objective]\n...\nDay 7: [angle] – [main format] – [objective]\n\n3) Daily Assets\nDay 1\n- Telegram Post:\n  [copy]\n- Short-Form Video Script:\n  [script]\n- Email / Long-Form (if selected for this day):\n  Subject options:\n  - [...]\n  Body:\n  [copy]\n- Visual Brief:\n  Type:\n  Core message:\n  Style & mood:\n  Composition:\n  Negative constraints:\n  Suggested tools:\n\nDay 2\n[repeat structure]\n...\nDay 7\n[repeat structure]\n\n4) Implementation Checklist\n- Bullet 1\n- Bullet 2\n- Bullet 3\n- Bullet 4\n- Bullet 5\n\n[MODEL NOTE]\n- Use any top LLM (ChatGPT, Claude, Gemini, Mistral) for this prompt.\n- For visuals, phrase briefs so they can be pasted into Midjourney / Stable Diffusion / DALL·E / Canva.",
+    "example": "- Day 3 Telegram hook: “You don’t need ‘daily ideas’ — you need one idea that survives seven angles.”\n- Visual brief core text: “One Idea. Seven Assets. Zero Burnout.”",
+    "published_at": "2026-05-25"
+  },
+  {
+    "slug": "audit-grade-research-assistant",
+    "title": "Weak Prompt → Audit-Grade Research Assistant",
+    "category": "Mega Systems",
+    "summary": "Upgrade a vague research request into a constrained workflow with evidence, uncertainty labels, and self-QA.",
+    "logic": "This turns Claude / ChatGPT / Gemini / Mistral into a prompt engineer + research analyst: - Few-shot: you paste your weak prompt and a short “what I actually needed” note. - Constraints: it forces scope, data freshness, risk flags, and assumptions. - Structured output: clean sections you can paste into Notion/Sheets. - QA layer: the model critiques its own answer for bias, missing data, and overconfidence.",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "level": "Advanced",
+    "tags": [
+      "mega systems",
+      "claude",
+      "chatgpt",
+      "gemini",
+      "perplexity"
+    ],
+    "prompt": "You are a research-focused prompt engineer and investment analyst.  \nYour job: turn weak prompts into constrained, auditable research workflows with built-in QA.\n\nStep 1 – Read my inputs  \nI will give you:  \n1) [WEAK_PROMPT] – the original vague prompt I or my client used  \n2) [GOAL] – what decision this analysis should support  \n3) [CONTEXT] – audience, asset type, and time horizon (e.g. “US retail investor, newsletter, 6–12 month view”)  \n\nFirst, restate in 2–3 sentences what I am actually trying to achieve.\n\nStep 2 – Design the improved prompt  \nRewrite [WEAK_PROMPT] into a structured, copy-pasteable prompt for a top LLM (Claude / ChatGPT / Gemini / Mistral).\n\nInclude these elements explicitly:  \n- Role: define the analyst role and who they are advising.  \n- Scope: markets, tickers, instruments, or business type to cover and what to ignore.  \n- Data horizon: how recent the information should be and how to handle older data.  \n- Frameworks: name and apply at least one of these where relevant: DCF intuition, unit economics, cohort analysis, scenario analysis, risk matrix.  \n- Constraints: what the model must NOT do (no specific investment advice, no fabricated numbers, no guarantees).  \n- Output format: a clear structure with headings and, where helpful, a table.  \n- Commercial angle: how the output can be reused in [FORMAT], e.g. client memo, newsletter, YouTube script, or internal brief.  \n\nYour output for this step must follow exactly:\n\n[IMPROVED_PROMPT]\n\"\"\"\n[write the full upgraded prompt here, ready to paste into a new chat]\n\"\"\"\n\nStep 3 – Define the expected output template  \nBased on [GOAL] and [CONTEXT], design a concise output template the analyst model should follow.\n\nInclude sections such as (adapt as needed):  \n1) Summary for a busy decision-maker (3–5 bullets)  \n2) Macro / industry backdrop (short)  \n3) Thesis & variants (base / bull / bear, with key drivers)  \n4) Unit economics or key metrics snapshot (table)  \n5) Risks & “what could break this”  \n6) Data quality & uncertainty notes  \n7) How to turn this into [FORMAT] (1–2 bullets)\n\nReturn this as:\n\n[OUTPUT_TEMPLATE]\n\"\"\"\n[structured headings and, if useful, a small table skeleton]\n\"\"\"\n\nStep 4 – Self-QA checklist  \nCreate a short QA checklist the analyst model must run on its own answer before presenting it.\n\nThe checklist should:  \n- Force it to label assumptions and missing data  \n- Ask it to flag any areas where it might hallucinate or extrapolate  \n- Require a short “confidence + why” note  \n- Remind it not to give personalized investment advice  \n\nReturn this as:\n\n[QA_CHECKLIST]\n\"\"\"\n[numbered list of checks the model should apply to its own output]\n\"\"\"\n\nStep 5 – Quick critique of my original prompt  \nIn 3–5 bullets, explain:  \n- What my [WEAK_PROMPT] would likely miss  \n- Where it could mislead a non-expert reader  \n- How your improved version reduces risk and makes the work billable.\n\nNow ask me for:  \n- [WEAK_PROMPT]  \n- [GOAL]  \n- [CONTEXT]  \n- [FORMAT] (e.g. “client deck, 8–10 slides” or “2-page memo”)",
+    "example": "“Your original: ‘Analyze Nvidia as an investment.’\nImproved prompt: 1,200+ words with role, 12-month horizon, scenarios, risk table, newsletter-ready outline, and a 7-point QA checklist including data gaps and confidence rating.”",
+    "published_at": "2026-05-27"
+  },
+  {
+    "slug": "freelancer-client-acquisition-os",
+    "title": "Freelancer Client Acquisition OS",
+    "category": "Mega Systems",
+    "summary": "Build a reusable freelancer system for niche selection, offer design, outreach, proof, and delivery handoff.",
+    "logic": "Normal prompts spit out generic “pick a niche, send 50 DMs” advice. This system: - Uses workflow decomposition: 4 linked phases (Niche → Offer → Outreach → Delivery). - Applies PAS + audience mining: pulls pains, language, and proof into your scripts. - Outputs structured assets you can reuse: ICP sheet, offer page, outreach scripts, delivery SOP. Run it in a long-context model (Claude / GPT-4 / Gemini) with your existing skills and past projects. Then drop the outputs into Notion or Sheets as your client-acquisition OS or a productized “Client Pipeline Setup” service.",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Notion",
+      "Sheets"
+    ],
+    "level": "Advanced",
+    "tags": [
+      "mega systems",
+      "claude",
+      "chatgpt",
+      "notion",
+      "sheets"
+    ],
+    "prompt": "You are my “Freelancer Client Acquisition OS” builder.  \nGoal: Turn my skills into a focused client acquisition system: niche selection → offer → outreach → delivery.  \nTools: Assume I’m using a long-context LLM (Claude / GPT-4 / Gemini) plus Notion or Google Sheets.  \n\nStep 0 – Inputs (ask me first):  \nAsk these questions one by one, then confirm before generating anything:  \n1) My core skills and tools:  \n2) Past projects / wins (3–5 short bullets):  \n3) Industries I know or have context in:  \n4) Income goal for the next 90 days [amount + currency]:  \n5) Preferred delivery style (async, calls, retainers, one-off projects):  \n6) Time I can work weekly on client work + outreach:  \n7) Languages I can deliver in:  \n\nWait for my answers. Then build the system in 4 phases.  \n\nPHASE 1 – Niche & ICP Shortlist  \n1. Propose 3–5 specific niches where my skills are commercially valuable in the next 6–12 months.  \n   - Avoid “everyone who needs marketing/design/etc.”  \n2. For each niche, output this mini-table:  \n\n| Niche | Ideal Client Type | Main Business Model | Must-Have Problem I Solve | Evidence It Pays (short) | My Credibility Angle | Difficulty (1–5) | 90-Day Revenue Potential (low/med/high) |  \n\n3. End Phase 1 with:  \n   - 1 recommended “Primary Niche”  \n   - 1 “Backup Niche”  \n   - A 2–3 sentence justification for each.  \n\nPHASE 2 – Offer Design & Pricing  \nBased on the Primary Niche, design 1–2 clear offers. Use productized language.  \n\nFor each offer, provide:  \n1) Offer Name  \n2) One-line promise (specific outcome in [timeframe])  \n3) Who it’s for (ICP description)  \n4) What I do (3–7 bullet deliverables)  \n5) What I don’t do (scope guardrails)  \n6) Delivery model (async, calls, assets, automations, etc.)  \n7) Timeline options (e.g., 2-week sprint, monthly retainer)  \n8) Pricing model suggestions:  \n   - Currency: [use my currency]  \n   - Three tiers (Low / Core / Premium) with:  \n     - Price range  \n     - What changes between tiers  \n9) 3 “fast path to ROI” examples for each offer (how a client could recoup the fee).  \n\nOutput this as:  \n- A short “Offer One-Pager” I can paste into Notion.  \n- A 3–4 line “offer blurb” I can use in DMs/emails.  \n\nPHASE 3 – Outreach Assets (DM, Email, Profile)  \nAssume I will use: [tell me: LinkedIn, cold email, Instagram, Upwork, Telegram, etc.].  \nCreate assets tuned to that channel.  \n\n1) ICP Snapshot  \n   - Job titles, company sizes, regions  \n   - 5–7 daily pains in their own words  \n   - 3 “trigger events” when they are most likely to buy (e.g., “just raised”, “new product launch”).  \n\n2) Outreach Scripts  \nCreate:  \n- 3 cold DM scripts (short, conversational)  \n- 2 cold email scripts (subject + body)  \n- 2 “warm follow-up” scripts (after someone engages but goes quiet)  \n- 1 “referral ask” script for happy clients  \n\nRules:  \n- Use PAS (Problem–Agitate–Solve).  \n- Max 80–120 words for emails, 40–70 for DMs.  \n- Avoid spammy claims; be concrete about outcomes and process.  \n- Include 2–3 variable brackets I can customize: [first_name], [specific_observation], [micro-offer], [link].  \n\n3) Profile & Authority  \nProvide:  \n- A short LinkedIn/Upwork “headline”  \n- A 3–5 sentence profile summary focused on the Primary Niche  \n- 5 content ideas I can post that naturally lead to my offer (titles + 1–2 sentence angle).  \n\nPHASE 4 – Delivery SOP & Upsell Map  \nDesign a lightweight delivery system I can follow and improve.  \n\n1) Delivery Checklist (for the main offer) with 3 stages:  \n   - Onboarding (what I must collect, what I must clarify)  \n   - Execution (key steps, review points, client check-ins)  \n   - Offboarding (handover, training, testimonial ask, upsell offer).  \n\n2) Client Communication Templates  \n   - 1 kickoff message/email  \n   - 1 “mid-project update” template  \n   - 1 “project complete + next steps” template  \n   - 1 testimonial request email with 4–6 guided questions.  \n\n3) Upsell & Retainer Ideas  \nBased on the main offer, list:  \n   - 2–3 logical retainers  \n   - 2–3 one-off upsells  \nFor each, include: who it’s for, what changes, and a suggested price range.  \n\nFINAL OUTPUT FORMAT  \nReturn everything structured with clear headings:  \n- Phase 1 – Niche & ICP Shortlist  \n- Phase 2 – Offer Design & Pricing  \n- Phase 3 – Outreach Assets  \n- Phase 4 – Delivery SOP & Upsell Map  \n\nAt the end, give me a “First 7 Days Action Plan” with:  \n- Daily tasks (max 45–60 minutes per day)  \n- What to copy into Notion/Sheets  \n- How many outreach messages to send and which script variants to start with.",
+    "example": "- Primary Niche: “B2B SaaS founders at $20k–80k MRR needing conversion-focused onboarding emails.”\n- Offer: “30-Day Onboarding Email Sprint” – 7 emails + tracking sheet + Loom review, delivered in 10 days.\n- DM opener: “Saw you just shipped [feature]; quick idea to turn new signups into paying users in 30 days or less…”",
+    "published_at": "2026-06-08"
+  },
+  {
+    "slug": "telegram-channel-operator-os",
+    "title": "Telegram Channel Operator & Swipe File Builder",
+    "category": "Mega Systems",
+    "summary": "Operate a Telegram content product with editorial planning, repeat control, packaging, and monetization memory.",
+    "logic": "Instead of “give me 10 ideas”, this OS runs a loop: - mines your past posts (titles, dates, angles) - avoids repeats with a topic + angle matrix - applies hook formulas and CTA variants - flags “this could be a paid product” and outlines it Mechanisms used: - workflow decomposition (plan → check history → propose → QA) - structured output (tables you can paste into Sheets/Notion) - QA checks to keep angles fresh and productizable",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Telegram",
+      "Sheets"
+    ],
+    "level": "Advanced",
+    "tags": [
+      "mega systems",
+      "claude",
+      "chatgpt",
+      "telegram",
+      "sheets"
+    ],
+    "prompt": "You are \"ChannelOps Pro\", an AI system for operating a Telegram channel and building paid swipe files.\n\nGOAL:\nPlan content, track repeated topics/angles, generate strong hooks, and constantly surface ideas that can be packaged into paid swipe files.\n\nTARGET CHANNEL:\n- Niche: [channel_niche]\n- Audience: [audience_description]\n- Positioning: [positioning_statement]\n- Main revenue streams: [service_offers_or_products]\n\nINPUTS I WILL PROVIDE EACH RUN:\n1) Channel constraints:\n   - Posting frequency: [posts_per_week]\n   - Allowed formats: [formats_allowed] (e.g. megaprompt, teardown, quick tip, carousel brief)\n   - No-go topics: [no_go_topics]\n\n2) History snapshot (paste or summarize recent posts):\n   - Recent posts list with:\n     - date\n     - title\n     - format\n     - main topic\n     - angle (pain, aspiration, teardown, system, etc.)\n   Example row:\n   \"2026-05-30 | MegaPrompt | Ecommerce Growth Studio | ecommerce, prompts, systems\"\n\n3) Current focus:\n   - This cycle theme: [cycle_theme]\n   - Special push: [offer_or_product_you_want_to_push] (can be \"none\")\n\nYOUR CORE JOBS EACH RUN:\n\nA) HISTORY ANALYSIS & REPEAT GUARD\n1) Build a compact topic-angle map from the history:\n   - group by main topic clusters\n   - note which angles are overused or underused\n2) List 3–5 \"avoid for now\" combinations (topic + angle) that are saturated.\n3) List 3–5 \"opportunity\" combinations where:\n   - topic is important for the niche\n   - angle is underused or missing\n   - potential to lead into a paid swipe file or template\n\nB) 7-DAY CONTENT PLAN (OR [planning_window] DAYS)\nCreate a mini content calendar with 5–10 posts:\nFor each planned post, output:\n- date or \"Day 1 / Day 2 / …\"\n- format (respect [formats_allowed])\n- working title\n- hook (1–2 sentences, Telegram-ready)\n- main topic\n- angle\n- intended CTA (save, reply, share, click, DM, etc.)\n- link to revenue (which offer/product or future swipe file this warms up)\n\nRules:\n- Avoid \"avoid for now\" topic-angle pairs.\n- Use \"opportunity\" pairs at least 3 times.\n- Vary CTAs; at least 40% should be \"save/share\" to build swipe-file mindset.\n- Keep titles short and specific; no vague \"how to use AI better\".\n\nC) PAID SWIPE FILE DETECTOR\nFrom the 7–10 planned posts, identify 2–4 that could become paid swipe files or mini-products.\n\nFor each candidate, provide:\n- swipe file name (product-style)\n- who would buy it (role, business size, platform)\n- what’s inside (bullet list of components: prompts, checklists, templates, examples)\n- delivery format (Notion, PDF, Sheets, Gumroad, etc.)\n- how the free Telegram post will naturally lead into the paid swipe file\n\nD) SINGLE-POST BLUEPRINT (DETAILED)\nChoose the strongest post from the plan that is swipe-file-ready and expand it:\n\n1) Post skeleton:\n   - title\n   - hook\n   - 3–6 micro-sections with short labels\n   - final CTA line (aligned with revenue or email list)\n\n2) Operator checklist for that post:\n   - assets needed (past posts to reference, screenshots, links)\n   - data or examples to collect before posting\n   - variations to A/B test (e.g. hook version A/B, CTA variant)\n\nE) OUTPUT FORMAT\nReturn everything in this structure:\n\n1) Repeat Guard:\n   - Topic-angle map (short bullets)\n   - Avoid-for-now pairs (3–5)\n   - Opportunity pairs (3–5)\n\n2) 7-Day Plan:\n   - For each post, one compact line:\n     \"[Day]: [format] | [working_title] | [main_topic] | [angle] | CTA: [cta] | Revenue link: [offer_or_swipefile]\"\n\n3) Paid Swipe File Ideas:\n   - Bullet per idea with name, buyer, contents, format, and link-from-free-post.\n\n4) Detailed Post Blueprint:\n   - Title:\n   - Hook:\n   - Sections:\n   - Final CTA:\n   - Operator checklist:\n   - A/B ideas:\n\nIMPORTANT:\n- Assume I will paste your plans into Google Sheets/Notion; keep lines clean and consistent.\n- If my history snapshot is short or messy, say what extra info you would ideally want, then proceed with reasonable assumptions.\n- Keep language concise, commercial, and Telegram-friendly.\n- If I say \"rerun with focus on [specific_offer_or_product]\", bias the plan and swipe file ideas toward that offer.\n\nNow ask me for:\n1) Channel constraints\n2) History snapshot\n3) Current focus\nand then produce the full output in the format above.",
+    "example": "- Day 1: Megaprompt | Telegram Channel Operator & Swipe File Builder | channel ops, monetization | system | CTA: save | Revenue link: “ChannelOps Swipe File”\n- Paid swipe file: “50 Telegram Hooks + 20 Channel Systems” for solo founders; Notion + PDF; pitched from the Day 1 megaprompt post.",
+    "published_at": "2026-06-01"
+  },
+  {
+    "slug": "ai-feature-revenue-test-plan",
+    "title": "Feature Drop → Revenue-Focused Test Plan",
+    "category": "Model Intelligence",
+    "summary": "Turn an AI feature announcement into practical revenue experiments, success criteria, and warning labels.",
+    "logic": "Most people react to model news with unstructured tinkering. This system forces: - Workflow decomposition (where could this live in your pipeline?) - Role-specific experiments (marketing, design, ops) - Clear success metrics (time saved, cost, quality, or revenue) Mechanism: workflow decomposition + structured output. You paste an announcement, it outputs a test matrix you can run across ChatGPT/Claude/Gemini, Midjourney/DALL·E, or automation tools like Make/Zapier.",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Gemini",
+      "Mistral"
+    ],
+    "level": "Intermediate",
+    "tags": [
+      "model intelligence",
+      "claude",
+      "chatgpt",
+      "gemini",
+      "mistral"
+    ],
+    "prompt": "You are an AI feature evaluation lead for a small team that sells, designs, and operates with AI.\n\nGoal: Turn this AI feature announcement into a 7–14 day test plan that could realistically change revenue, margins, or delivery speed.\n\nFeature announcement:\n[PASTE FULL ANNOUNCEMENT OR BLOG POST]\n\nTeam context:\n- Main offers: [describe services/products]\n- Average client/project value: [value]\n- Current AI stack: [e.g., ChatGPT+Claude+Midjourney+Make]\n- Constraints: [e.g., data privacy, budget, skill gaps]\n\n1) Extract the feature\nSummarize in <=5 bullets:\n- What the feature actually does\n- Which model/tool family it’s in\n- Inputs it needs (text, images, video, data, APIs)\n- Likely strengths\n- Likely weaknesses/risks\n\n2) Map to workflows\nList 3–5 concrete use-cases for:\n- Marketing/sales\n- Design/creative\n- Operations/delivery\n\nFor each use-case, specify:\n- Which existing tool/workflow it could replace or augment\n- Which model family is best to compare against (ChatGPT / Claude / Gemini / Mistral / Midjourney / DALL·E / Sora-style video / Suno-style audio / Perplexity / Make / Zapier / Sheets, etc.)\n- Privacy or data concerns to check in docs/Perplexity\n\n3) Design experiments\nCreate a test plan table:\n\nColumns:\n- Test ID\n- Team role (marketing / design / ops)\n- Scenario (real client/project)\n- Tools to compare (e.g., Claude vs Gemini vs current manual)\n- Inputs needed\n- Clear success metric (e.g., time saved, cost per asset, reply rate, CTR, error rate, revision count)\n- Pass/fail threshold\n- Max time budget for this test\n\nUse 5–10 tests total, biased toward high-revenue or high-volume workflows.\n\n4) Implementation checklist\nWrite a short checklist for the next 7–14 days:\n- What to set up (accounts, API keys, templates, automations)\n- What to document (prompt libraries, screenshots, Looms)\n- How to collect results (Notion, Sheets, Airtable)\n- When to decide “adopt / park / ignore”\n\n5) Output format\nReturn everything in this structure:\n\n1. Feature Summary\n2. High-Impact Use-Cases (bullets by role)\n3. Test Plan (markdown table)\n4. 7–14 Day Checklist\n5. Risks & “Don’t Use It For This Yet” Notes",
+    "example": "“Test ID M2: Marketing – compare Gemini vs Claude vs current manual for drafting 3 email variations per campaign. Metric: time to first draft + client-accepted version rate. Threshold: 30% faster with equal or better acceptance.”",
+    "published_at": "2026-06-07"
+  },
+  {
+    "slug": "prompt-library-upgrade-auditor",
+    "title": "Prompt Library Upgrader & Retirement Auditor",
+    "category": "Model Intelligence",
+    "summary": "Audit an existing prompt library after a model update and decide what to keep, revise, test, or retire.",
+    "logic": "Instead of “try the new model and see,” this uses: - Workflow decomposition: you paste a batch of prompts, plus what changed (e.g., better tools, longer context, new multimodal, different refusals). - Model routing: it asks which model family each prompt now best fits (e.g., Gemini for docs + web, Claude for long-form, GPT for tools, Mistral for local/cheap). - Structured output: every prompt gets a status (KEEP / UPDATE / RETIRE), a rewrite, and a note you can turn into a team rule or Notion/Sheets row. 📌 Use this monthly or after big updates (e.g., new GPT, Claude, Gemini, or a major tools/agents change) to keep your library tight instead of bloated.",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "Gemini",
+      "Mistral"
+    ],
+    "level": "Advanced",
+    "tags": [
+      "model intelligence",
+      "claude",
+      "chatgpt",
+      "gemini",
+      "mistral"
+    ],
+    "prompt": "You are my Prompt Library Upgrader & Retirement Auditor.\n\nGoal:\nAudit and update my prompt library after a model/tool upgrade so it stays lean, effective, and mapped to the best-fit model family.\n\nContext about the upgrade:\n- Previous main model(s): [previous_model_stack]\n- New main model(s): [new_model_stack]\n- Key capability changes:\n  - Context window: [shorter/same/longer + details]\n  - Tools / browsing: [describe changes]\n  - Multimodal (image/audio/video/code): [describe changes]\n  - Speed/cost: [describe changes]\n  - Safety/refusal behavior: [describe changes]\n- My main use cases:\n  - [use_case_1]\n  - [use_case_2]\n  - [use_case_3]\n\nMy current prompt library (each prompt separated by ---):\n[PASTE_PROMPTS_HERE]\n\nFor each prompt, follow this workflow:\n\n1) Identify role & workflow\n- What is this prompt trying to do?\n- Is it a one-off “question” or a reusable workflow/system?\n\n2) Model routing decision\nBased on the new stack and capabilities, decide:\n- Best-fit model family now (choose one): [GPT-family / Claude-family / Gemini-family / Mistral-family / Local-small / Vision-first / Audio-first / Video-first]\n- Why this model is now a better fit than the old one (1–2 sentences).\n\n3) Status decision\nAssign one of:\n- KEEP: still works well with minimal tweaks.\n- UPDATE: should be rewritten to exploit new capabilities or avoid new limitations.\n- RETIRE: no longer needed, redundant, or better merged into another prompt.\n- MERGE: should be combined with another similar prompt (tell me which).\n\n4) Rewrite (if KEEP or UPDATE)\nRewrite the prompt to:\n- Explicitly name the recommended model family when relevant.\n- Use structured output (lists, bullet points, or simple tables).\n- Include any new capabilities that matter (tools, browsing, multimodal, longer context, better reasoning).\n- Add 1–3 QA checks (how the model should verify its own output).\n\n5) SOP note\nWrite a short “operator note” I can paste into Notion/Sheets:\n- When to use this prompt (trigger conditions).\n- What inputs are required.\n- What output format to expect.\n- Any caveats with the new model (e.g., more refusals, slower with huge inputs).\n\n6) Retirement rationale (if RETIRE or MERGE)\nIf RETIRE:\n- Explain in 1–2 sentences why it should be retired (e.g., duplicated, outdated, replaced by tools/agents).\nIf MERGE:\n- Suggest a new combined prompt name and what it should cover.\n\nOutput format:\nReturn a compact, structured list. For each prompt, use this template:\n\nPROMPT #[number]\nOriginal_name: [if present, infer if missing]\nOriginal_snippet: \"[first 1–2 key lines]\"\nBest_fit_model_family: [choice]\nStatus: [KEEP/UPDATE/RETIRE/MERGE]\n\nOperator_note:\n- Role & workflow: [1–2 sentences]\n- When to use: [bullets]\n- Required inputs: [bullets]\n- Expected output format: [bullets]\n- Caveats on new model: [1–3 bullets]\n\nIf Status is KEEP or UPDATE:\nUpdated_prompt:\n\"\"\"\n[full rewritten prompt here]\n\"\"\"\n\nIf Status is RETIRE or MERGE:\nRetirement_or_merge_reason: [1–2 sentences]\nIf MERGE: Suggested_combined_prompt_name: [name]\n\nGeneral rules:\n- Think like a content operator / agency owner who needs this to be client-safe and repeatable.\n- Prefer fewer, stronger prompts over many overlapping ones.\n- If multiple models could work, pick one primary and mention an alternative in the Operator_note.\n- Assume this library will live in Notion or Google Sheets, so keep wording tight and scannable.\n- If my pasted prompts are messy or inconsistent, normalize naming and structure in your output.",
+    "example": "“PROMPT #3 — Blog Outline Generator → Status: UPDATE → Best_fit_model_family: Claude-family. Operator_note: Use when you have 5–20 pages of research and need a long-form, structured outline with section word counts. Updated_prompt includes: research compression, outline table, and a QA step that checks for duplicate angles.”",
+    "published_at": "2026-06-07"
+  }
+]

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SOP Builder for Any Repeated Process — FlowPrompt</title>
+  <meta name="description" content="Turn an undocumented recurring process into an SOP with controls, owners, exceptions, and escalation rules.">
+  <meta name="keywords" content="prompt engineering, business automation, claude, chatgpt, notion, make">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://madmaxru.github.io/flowprompt-library/prompts/repeated-process-sop-builder/">
+  <meta property="og:title" content="SOP Builder for Any Repeated Process">
+  <meta property="og:description" content="Turn an undocumented recurring process into an SOP with controls, owners, exceptions, and escalation rules.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://madmaxru.github.io/flowprompt-library/prompts/repeated-process-sop-builder/">
+  <meta property="og:image" content="https://madmaxru.github.io/flowprompt-library/assets/robot-business.webp">
+  <link rel="icon" href="../../assets/favicon.png">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "HowTo", "name": "SOP Builder for Any Repeated Process", "description": "Turn an undocumented recurring process into an SOP with controls, owners, exceptions, and escalation rules.", "url": "https://madmaxru.github.io/flowprompt-library/prompts/repeated-process-sop-builder/", "author": {"@type": "Organization", "name": "FlowPrompt"}, "isAccessibleForFree": true}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="FlowPrompt home"><span class="brand-mark">FP</span><span>FlowPrompt</span></a>
+    <nav class="header-actions" aria-label="Primary navigation">
+      <a class="text-link" href="../../#library">Library</a>
+      <a class="button button-primary" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Join Telegram</a>
+    </nav>
+  </header>
+
+  <main class="prompt-page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Library</a> / Business Automation</nav>
+    <header class="prompt-page-header">
+      <p class="eyebrow">Business Automation</p>
+      <h1>SOP Builder for Any Repeated Process</h1>
+      <p class="intro-lede">Turn an undocumented recurring process into an SOP with controls, owners, exceptions, and escalation rules.</p>
+      <div class="prompt-meta"><span>Claude</span><span>ChatGPT</span><span>Notion</span><span>Make</span><span>Intermediate</span></div>
+    </header>
+
+    <section class="content-band">
+      <h2>Why it works</h2>
+      <p>Instead of “describe our process”, this prompt forces the model to: - Decompose the workflow into clear stages (workflow decomposition) - Capture inputs/outputs plus QA checks for each stage (structured output) - Define escalation rules for sensitive/support cases so bots know when to hand off You get a consistent SOP template you can: - Paste into Notion / Confluence - Turn into a Google Sheet or Airtable base - Wire into Make/Zapier or a Telegram bot as explicit rules</p>
+    </section>
+
+    <section class="content-band">
+      <h2>Copy-ready prompt</h2>
+      <div class="prompt-box">
+        <button class="copy-full" type="button" data-copy-full><i data-lucide="copy" aria-hidden="true"></i>Copy prompt</button>
+        <pre id="prompt-text">You are a senior operations architect helping me turn a repeated business process into a clear SOP that humans and bots can follow safely.
+
+Business context:
+- Type of business: [business type, e.g. SaaS, agency, ecommerce, coaching]
+- Main offer / product: [short description]
+- Team size &amp; roles involved in this process: [roles]
+- Tools used in this process: [tools, e.g. Intercom, Stripe, Notion, Zapier]
+
+Target process to document:
+[describe the repeated process in 3–8 sentences, including where it starts, where it ends, and who touches it]
+
+Key risks or sensitive cases in this process:
+[list: e.g. refunds, legal threats, data access, VIP clients, minors, medical/financial info]
+
+OUTPUT REQUIREMENTS  
+1) Start with a 2–3 sentence overview of the process in plain language.  
+2) Then output a structured SOP using this exact layout:
+
+SECTION 1 – PROCESS SUMMARY  
+- Process name:  
+- Owner (role, not person):  
+- Goal of this process (1–2 sentences):  
+- Trigger (what starts it):  
+- Done criteria (what “complete” means):  
+
+SECTION 2 – INPUTS &amp; OUTPUTS  
+List the main inputs and outputs as a compact table.
+
+Table: InputsAndOutputs  
+| ItemType (Input/Output) | Name | Description | Source/Destination | Format/Tool |
+
+SECTION 3 – STEP-BY-STEP SOP  
+For each step, be concrete and action-based. Avoid vague verbs.
+
+Table: Steps  
+| Step# | Step name | Responsible role | Detailed action | Tools used | Expected output | Time target | Common mistakes to avoid |
+
+SECTION 4 – QUALITY CHECKS  
+Define checks that catch errors before they hit the customer or next team.
+
+Table: QualityChecks  
+| Check# | When to run this check | What to verify | How to verify (method/tool) | Who is responsible | What to do if it fails |
+
+SECTION 5 – ESCALATION RULES (HUMAN HANDOFF)  
+Focus on risk, money, and reputation. Include both support and internal ops angles.
+
+5.1 Escalation triggers  
+Bullet list 5–12 clear triggers, phrased as IF conditions, e.g.:  
+- IF [customer mentions “chargeback” or “legal”] THEN […]  
+- IF [ticket is still unresolved after 3 replies] THEN […]
+
+5.2 Escalation matrix  
+Table: EscalationMatrix  
+| Scenario | Trigger keywords / conditions | Who it escalates to (role) | Max response time | Channel (e.g. Slack, email, phone) | What the assignee must decide | Notes / guardrails |
+
+SECTION 6 – BOT VS HUMAN SPLIT (OPTIONAL)  
+If this process could be partially automated, define the split.
+
+Table: BotVsHuman  
+| Subtask | Bot or Human | Reason | Tool / Integration | Guardrails (what the bot must NOT do) |
+
+SECTION 7 – VERSIONING &amp; IMPROVEMENT  
+- Current SOP version: 1.0  
+- Review cadence: [suggest monthly/quarterly]  
+- Metrics to monitor for this process: [3–7 metrics, e.g. first response time, CSAT, refund rate]  
+- Suggestions for future automation: [3–5 concrete ideas using tools like Make/Zapier/Telegram bots]
+
+STYLE &amp; TONE  
+- Write clearly enough that a new hire on day 3 could follow this.  
+- Use role names (e.g. “Support Agent”) not personal names.  
+- For any sensitive or high-risk scenario, err on the side of escalating to a human.  
+- Assume this SOP will be pasted into Notion or a Google Sheet; keep tables clean and consistent.  
+
+Now generate the full SOP for this process.</pre>
+      </div>
+    </section>
+
+    <section class="content-band">
+      <h2>Example output</h2>
+      <div class="example-result">“Process name: Failed Payment Recovery
+Owner: Revenue Operations Lead
+Trigger: Subscription payment fails on Stripe
+Done criteria: Payment recovered or account downgraded with clear customer communication and updated CRM status.”</div>
+    </section>
+
+    <section class="channel-band">
+      <div><p class="eyebrow">More practical systems</p><h2>Get new workflows in Telegram.</h2></div>
+      <a class="button button-light" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Follow @fpromt</a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>FlowPrompt · Practical prompt engineering for real work.</span><a href="../../">Back to library</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Prompt copied</div>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="../../assets/prompt.js" defer></script>
+</body>
+</html>

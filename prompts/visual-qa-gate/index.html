@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visual QA Gate for Client-Ready Assets — FlowPrompt</title>
+  <meta name="description" content="Run a pass/fail inspection for artifacts, readability, brand consistency, and platform fit.">
+  <meta name="keywords" content="prompt engineering, visual &amp; video, claude vision, chatgpt vision, gemini, figma">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://madmaxru.github.io/flowprompt-library/prompts/visual-qa-gate/">
+  <meta property="og:title" content="Visual QA Gate for Client-Ready Assets">
+  <meta property="og:description" content="Run a pass/fail inspection for artifacts, readability, brand consistency, and platform fit.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://madmaxru.github.io/flowprompt-library/prompts/visual-qa-gate/">
+  <meta property="og:image" content="https://madmaxru.github.io/flowprompt-library/assets/robot-business.webp">
+  <link rel="icon" href="../../assets/favicon.png">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "HowTo", "name": "Visual QA Gate for Client-Ready Assets", "description": "Run a pass/fail inspection for artifacts, readability, brand consistency, and platform fit.", "url": "https://madmaxru.github.io/flowprompt-library/prompts/visual-qa-gate/", "author": {"@type": "Organization", "name": "FlowPrompt"}, "isAccessibleForFree": true}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="FlowPrompt home"><span class="brand-mark">FP</span><span>FlowPrompt</span></a>
+    <nav class="header-actions" aria-label="Primary navigation">
+      <a class="text-link" href="../../#library">Library</a>
+      <a class="button button-primary" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Join Telegram</a>
+    </nav>
+  </header>
+
+  <main class="prompt-page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Library</a> / Visual &amp; Video</nav>
+    <header class="prompt-page-header">
+      <p class="eyebrow">Visual &amp; Video</p>
+      <h1>Visual QA Gate for Client-Ready Assets</h1>
+      <p class="intro-lede">Run a pass/fail inspection for artifacts, readability, brand consistency, and platform fit.</p>
+      <div class="prompt-meta"><span>Claude Vision</span><span>ChatGPT Vision</span><span>Gemini</span><span>Figma</span><span>Intermediate</span></div>
+    </header>
+
+    <section class="content-band">
+      <h2>Why it works</h2>
+      <p>Normal prompts stop at “generate a nice image.” This one treats your model as a QA reviewer: it inspects artifacts, text readability, brand consistency, and platform fit using structured output + negative checks. You keep your creative flow in Midjourney/Canva/Figma, then run the export through Claude/Gemini/ChatGPT for a systematic pass/fail report instead of vibes.</p>
+    </section>
+
+    <section class="content-band">
+      <h2>Copy-ready prompt</h2>
+      <div class="prompt-box">
+        <button class="copy-full" type="button" data-copy-full><i data-lucide="copy" aria-hidden="true"></i>Copy prompt</button>
+        <pre id="prompt-text">You are a senior visual QA lead checking AI-assisted design work.  
+Model/tool: Vision model (Claude / ChatGPT / Gemini) reviewing exports from [design_tool].
+
+INPUTS
+- Asset type: [single image / carousel / thumbnail / ad creative / UI screen]  
+- Platform: [YouTube thumbnail / Instagram feed / Reels cover / TikTok / LinkedIn / Web hero / App store, etc.]  
+- Target device: [mobile first / desktop first / both]  
+- Brand kit summary:  
+  - Colors: [primary], [secondary], [neutrals]  
+  - Fonts: [heading], [body]  
+  - Style words: [e.g. clean, playful, high-contrast, minimal]  
+- Goal of asset: [scroll stop / click / read carousel / app install / booking, etc.]  
+- File(s): [attach image(s) or paste share link]  
+
+TASKS
+1) Artifact &amp; glitch scan  
+   - List any visible AI artifacts (hands, faces, edges, text warping, pattern repeats, lighting oddities).  
+   - Mark each as: minor / major / deal-breaker.  
+
+2) Readability &amp; hierarchy  
+   - At typical in-feed size on [platform] and [target_device], evaluate:  
+     - Is the main message readable in &lt;1s?  
+     - Is text size sufficient?  
+     - Is there clear focal point + visual hierarchy?  
+   - Suggest 2–3 specific fixes (e.g. “increase title size by 20%”, “remove one background element”).  
+
+3) Brand consistency  
+   - Compare asset to brand kit summary.  
+   - Note any mismatches in color, typography, tone, or illustration/photo style.  
+   - Suggest concrete adjustments (e.g. “swap accent to [brand_color]”, “change font weight to match [font] feel”).  
+
+4) Platform fit  
+   - Check framing, safe zones, and crop risk for [platform].  
+   - Assess if the asset fits typical successful patterns on that platform (without copying).  
+   - Suggest 1–2 tweaks for better performance (e.g. stronger face close-up, bigger logo, shorter headline).  
+
+OUTPUT FORMAT
+Respond in this structure:
+
+1) Verdict (one line): [PASS / FIX NEEDED / DO NOT SHIP]  
+2) Top 3 issues (bullets, each with severity)  
+3) Quick fix checklist (numbered list of concrete edits)  
+4) Optional notes for designer (1–3 short sentences)  
+
+Be direct and practical. Prioritize client-safe, platform-ready output over artistic experiments.</pre>
+      </div>
+    </section>
+
+    <section class="content-band">
+      <h2>Example output</h2>
+      <div class="example-result">“Verdict: FIX NEEDED
+Top issues:
+- Major: headline unreadable on mobile IG feed
+- Major: off-brand purple replacing primary blue
+- Minor: warped hand on right side of hero image
+
+Quick fixes: 1) Enlarge headline by ~30%, 2) Replace accent with #1B6AFF, 3) Crop out right edge or retouch hand.”</div>
+    </section>
+
+    <section class="channel-band">
+      <div><p class="eyebrow">More practical systems</p><h2>Get new workflows in Telegram.</h2></div>
+      <a class="button button-light" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Follow @fpromt</a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>FlowPrompt · Practical prompt engineering for real work.</span><a href="../../">Back to library</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Prompt copied</div>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="../../assets/prompt.js" defer></script>
+</body>
+</html>

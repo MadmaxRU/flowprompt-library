@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sales Call → CRM &amp; Follow-Up Console — FlowPrompt</title>
+  <meta name="description" content="Transform a sales-call transcript into CRM fields, objections, buying signals, follow-up, and deal risk.">
+  <meta name="keywords" content="prompt engineering, business automation, claude, chatgpt, hubspot, pipedrive">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://madmaxru.github.io/flowprompt-library/prompts/sales-call-crm-console/">
+  <meta property="og:title" content="Sales Call → CRM &amp; Follow-Up Console">
+  <meta property="og:description" content="Transform a sales-call transcript into CRM fields, objections, buying signals, follow-up, and deal risk.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://madmaxru.github.io/flowprompt-library/prompts/sales-call-crm-console/">
+  <meta property="og:image" content="https://madmaxru.github.io/flowprompt-library/assets/robot-business.webp">
+  <link rel="icon" href="../../assets/favicon.png">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "HowTo", "name": "Sales Call → CRM & Follow-Up Console", "description": "Transform a sales-call transcript into CRM fields, objections, buying signals, follow-up, and deal risk.", "url": "https://madmaxru.github.io/flowprompt-library/prompts/sales-call-crm-console/", "author": {"@type": "Organization", "name": "FlowPrompt"}, "isAccessibleForFree": true}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="FlowPrompt home"><span class="brand-mark">FP</span><span>FlowPrompt</span></a>
+    <nav class="header-actions" aria-label="Primary navigation">
+      <a class="text-link" href="../../#library">Library</a>
+      <a class="button button-primary" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Join Telegram</a>
+    </nav>
+  </header>
+
+  <main class="prompt-page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Library</a> / Business Automation</nav>
+    <header class="prompt-page-header">
+      <p class="eyebrow">Business Automation</p>
+      <h1>Sales Call → CRM &amp; Follow-Up Console</h1>
+      <p class="intro-lede">Transform a sales-call transcript into CRM fields, objections, buying signals, follow-up, and deal risk.</p>
+      <div class="prompt-meta"><span>Claude</span><span>ChatGPT</span><span>HubSpot</span><span>Pipedrive</span><span>Advanced</span></div>
+    </header>
+
+    <section class="content-band">
+      <h2>Why it works</h2>
+      <p>Instead of “summarize this call”, this workflow forces the model to: - compress the transcript into CRM-ready fields, - extract objections and buying signals, - write a tailored follow-up email, - flag deal risk and next actions. It uses structured output + workflow decomposition so you can paste the same results into HubSpot, Pipedrive, Airtable, Notion, or a Google Sheet, or wire it into Make/Zapier or a Telegram bot. ✅ Use it for: B2B sales, agency discovery calls, high-ticket coaching, SaaS demos.</p>
+    </section>
+
+    <section class="content-band">
+      <h2>Copy-ready prompt</h2>
+      <div class="prompt-box">
+        <button class="copy-full" type="button" data-copy-full><i data-lucide="copy" aria-hidden="true"></i>Copy prompt</button>
+        <pre id="prompt-text">You are a sales ops assistant helping a small team keep CRM data clean and follow-ups sharp.  
+Tool family: optimize output for easy pasting into CRMs (HubSpot, Pipedrive, Close, Salesforce) or tables (Notion, Airtable, Google Sheets).
+
+TASK:
+Turn the following sales call transcript into:
+1) structured CRM fields,
+2) a personalized follow-up email,
+3) clear objections &amp; buying signals,
+4) a short deal risk assessment and next steps.
+
+CONTEXT:
+- Our company: [YOUR COMPANY NAME]  
+- Our offer: [OFFER SUMMARY: who it’s for, main outcome, pricing ballpark]  
+- Ideal customer: [1–2 SENTENCES]  
+- CRM field conventions (edit to match your system):  
+  - Deal stage options: [New Lead, Qualified, Proposal Sent, Verbal Yes, Closed Won, Closed Lost]  
+  - Deal size: numeric, in [CURRENCY]  
+  - Close probability: % bucketed as [20, 40, 60, 80]  
+  - Close date format: [YYYY-MM-DD]  
+
+INPUT TRANSCRIPT:
+[PASTE FULL CALL TRANSCRIPT HERE]
+
+STEP-BY-STEP WORKFLOW:
+1) Read the full transcript once.  
+2) Identify the true economic buyer, their role, and decision process.  
+3) Extract hard facts (company, size, tools, timelines, budget mentions).  
+4) Extract pains, desired outcomes, and any success metrics.  
+5) Extract objections, concerns, and blockers (budget, timing, authority, trust, competing options).  
+6) Infer realistic deal size, stage, and close probability based on the conversation quality.  
+7) Draft a follow-up email that:  
+   - recaps their situation in their own words,  
+   - lists 3–5 specific outcomes tied to our offer,  
+   - confirms next steps and timeline,  
+   - handles 1–2 main objections softly.  
+8) Output everything in the exact format below.
+
+OUTPUT FORMAT (DO NOT ADD EXTRA SECTIONS):
+
+[1] CRM_FIELDS (one line per field)
+- Contact name:
+- Contact role/title:
+- Company name:
+- Company size (employees or revenue band):
+- Industry:
+- Contact email (if mentioned or “unknown”):
+- Contact phone (if mentioned or “unknown”):
+- Current tools/stack:
+- Main pains (short list, comma-separated):
+- Desired outcomes (short list, comma-separated):
+- Budget mentioned (exact or “not discussed”):
+- Timeline to decide:
+- Decision process (who is involved, how they decide):
+- Competitors/alternatives mentioned:
+- Deal size estimate [CURRENCY]:
+- Deal stage:
+- Close probability (%):
+- Forecasted close date (best guess):
+- Key quotes (2–4 short quotes that show pain or intent):
+
+[2] FOLLOW_UP_EMAIL
+Subject: [clear, specific subject line]
+
+Hi [FIRST NAME],
+
+[Short personalized opener referencing 1–2 specific details from the call.]
+
+[1 short paragraph recapping their current situation and goals in their words.]
+
+[Bulleted list of 3–5 outcomes we can help them achieve, tied directly to what they said.]
+
+[1 short paragraph addressing their main concern/objection with reassurance or proof.]
+
+Next steps:
+- [Step 1 you’ll take]
+- [Step 2 they should take]
+- [Proposed date/time or decision timeline]
+
+Best,  
+[YOUR NAME]  
+[YOUR ROLE]  
+[YOUR COMPANY]  
+[YOUR CALENDLY / LINK]
+
+[3] OBJECTIONS_AND_SIGNALS
+- Main objections (bullets):
+- Hidden or implied objections:
+- Strong buying signals (bullets):
+- Champion identified? (who and why):
+- Potential blockers (people, budget, process):
+
+[4] DEAL_RISK_SUMMARY
+- Risk level: [Low / Medium / High]
+- 2–3 sentences on why you chose this risk level.
+- Recommended next 3 actions for the sales rep (bullets, concrete and time-bound).
+
+Only use information that is clearly supported or reasonably inferred from the transcript. If something is missing, write “unknown” instead of inventing details.</pre>
+      </div>
+    </section>
+
+    <section class="content-band">
+      <h2>Example output</h2>
+      <div class="example-result">- CRM_FIELDS → “Main pains: manual reporting, slow onboarding, inconsistent follow-up”
+- FOLLOW_UP_EMAIL → “Next steps: I’ll send a 2-page ROI outline; you’ll loop in your ops lead before Thursday.”
+- DEAL_RISK_SUMMARY → “Risk level: Medium – strong pain, but no confirmed budget owner yet.”</div>
+    </section>
+
+    <section class="channel-band">
+      <div><p class="eyebrow">More practical systems</p><h2>Get new workflows in Telegram.</h2></div>
+      <a class="button button-light" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Follow @fpromt</a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>FlowPrompt · Practical prompt engineering for real work.</span><a href="../../">Back to library</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Prompt copied</div>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="../../assets/prompt.js" defer></script>
+</body>
+</html>

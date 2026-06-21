@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FlowPrompt Library — Practical AI Prompt Systems</title>
+  <meta name="description" content="Copy-ready prompt systems for marketing, visual production, business automation, research, and model routing across ChatGPT, Claude, Gemini, Mistral, and creative AI tools.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://madmaxru.github.io/flowprompt-library/">
+  <meta property="og:title" content="FlowPrompt Library">
+  <meta property="og:description" content="Practical, copy-ready AI workflows for real work.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://madmaxru.github.io/flowprompt-library/">
+  <meta property="og:image" content="https://madmaxru.github.io/flowprompt-library/assets/robot-business.webp">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "FlowPrompt Library",
+    "description": "A free library of practical, model-agnostic AI prompt systems.",
+    "url": "https://madmaxru.github.io/flowprompt-library/",
+    "isPartOf": {"@type": "CreativeWorkSeries", "name": "FlowPrompt"}
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="FlowPrompt home">
+      <span class="brand-mark">FP</span>
+      <span>FlowPrompt</span>
+    </a>
+    <nav class="header-actions" aria-label="Primary navigation">
+      <a class="text-link" href="#library">Library</a>
+      <a class="button button-primary" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener">
+        <i data-lucide="send" aria-hidden="true"></i>
+        Join Telegram
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <p class="eyebrow">Free model-agnostic prompt library</p>
+        <h1 id="page-title">Prompt systems for work that has to ship.</h1>
+        <p class="intro-lede">Use structured AI workflows for sales, content, design, automation, research, and client delivery. Every system includes inputs, constraints, an output format, and QA.</p>
+        <div class="trust-row" aria-label="Supported tool families">
+          <span>ChatGPT</span><span>Claude</span><span>Gemini</span><span>Mistral</span><span>Sora</span><span>Kling</span><span>Make</span><span>Zapier</span>
+        </div>
+      </div>
+      <figure class="intro-visual">
+        <img src="assets/robot-business.webp" width="640" height="640" alt="FlowPrompt robot presenting a practical AI workflow">
+      </figure>
+    </section>
+
+    <section class="library" id="library" aria-labelledby="library-title">
+      <div class="library-heading">
+        <div>
+          <p class="eyebrow">Browse the workbench</p>
+          <h2 id="library-title">Copy, adapt, run.</h2>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite">Loading prompt systems…</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box" for="prompt-search">
+          <i data-lucide="search" aria-hidden="true"></i>
+          <span class="sr-only">Search prompts</span>
+          <input id="prompt-search" type="search" placeholder="Search outcomes, tools, or workflows" autocomplete="off">
+        </label>
+        <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+      </div>
+
+      <div class="prompt-grid" id="prompt-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <i data-lucide="search-x" aria-hidden="true"></i>
+        <h3>No matching systems</h3>
+        <p>Try a broader outcome or switch back to All.</p>
+      </div>
+    </section>
+
+    <section class="channel-band" aria-labelledby="channel-title">
+      <div>
+        <p class="eyebrow">New systems in your feed</p>
+        <h2 id="channel-title">Get the next useful workflow, not another AI-news dump.</h2>
+      </div>
+      <a class="button button-light" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener">
+        <i data-lucide="send" aria-hidden="true"></i>
+        Follow @fpromt
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>FlowPrompt · Practical prompt engineering for real work.</span>
+    <a href="https://t.me/fpromt" target="_blank" rel="noopener">Telegram</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Prompt copied</div>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
+

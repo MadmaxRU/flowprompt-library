@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prompt Library Upgrader &amp; Retirement Auditor — FlowPrompt</title>
+  <meta name="description" content="Audit an existing prompt library after a model update and decide what to keep, revise, test, or retire.">
+  <meta name="keywords" content="prompt engineering, model intelligence, claude, chatgpt, gemini, mistral">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://madmaxru.github.io/flowprompt-library/prompts/prompt-library-upgrade-auditor/">
+  <meta property="og:title" content="Prompt Library Upgrader &amp; Retirement Auditor">
+  <meta property="og:description" content="Audit an existing prompt library after a model update and decide what to keep, revise, test, or retire.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://madmaxru.github.io/flowprompt-library/prompts/prompt-library-upgrade-auditor/">
+  <meta property="og:image" content="https://madmaxru.github.io/flowprompt-library/assets/robot-business.webp">
+  <link rel="icon" href="../../assets/favicon.png">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "HowTo", "name": "Prompt Library Upgrader & Retirement Auditor", "description": "Audit an existing prompt library after a model update and decide what to keep, revise, test, or retire.", "url": "https://madmaxru.github.io/flowprompt-library/prompts/prompt-library-upgrade-auditor/", "author": {"@type": "Organization", "name": "FlowPrompt"}, "isAccessibleForFree": true}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="FlowPrompt home"><span class="brand-mark">FP</span><span>FlowPrompt</span></a>
+    <nav class="header-actions" aria-label="Primary navigation">
+      <a class="text-link" href="../../#library">Library</a>
+      <a class="button button-primary" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Join Telegram</a>
+    </nav>
+  </header>
+
+  <main class="prompt-page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Library</a> / Model Intelligence</nav>
+    <header class="prompt-page-header">
+      <p class="eyebrow">Model Intelligence</p>
+      <h1>Prompt Library Upgrader &amp; Retirement Auditor</h1>
+      <p class="intro-lede">Audit an existing prompt library after a model update and decide what to keep, revise, test, or retire.</p>
+      <div class="prompt-meta"><span>Claude</span><span>ChatGPT</span><span>Gemini</span><span>Mistral</span><span>Advanced</span></div>
+    </header>
+
+    <section class="content-band">
+      <h2>Why it works</h2>
+      <p>Instead of “try the new model and see,” this uses: - Workflow decomposition: you paste a batch of prompts, plus what changed (e.g., better tools, longer context, new multimodal, different refusals). - Model routing: it asks which model family each prompt now best fits (e.g., Gemini for docs + web, Claude for long-form, GPT for tools, Mistral for local/cheap). - Structured output: every prompt gets a status (KEEP / UPDATE / RETIRE), a rewrite, and a note you can turn into a team rule or Notion/Sheets row. 📌 Use this monthly or after big updates (e.g., new GPT, Claude, Gemini, or a major tools/agents change) to keep your library tight instead of bloated.</p>
+    </section>
+
+    <section class="content-band">
+      <h2>Copy-ready prompt</h2>
+      <div class="prompt-box">
+        <button class="copy-full" type="button" data-copy-full><i data-lucide="copy" aria-hidden="true"></i>Copy prompt</button>
+        <pre id="prompt-text">You are my Prompt Library Upgrader &amp; Retirement Auditor.
+
+Goal:
+Audit and update my prompt library after a model/tool upgrade so it stays lean, effective, and mapped to the best-fit model family.
+
+Context about the upgrade:
+- Previous main model(s): [previous_model_stack]
+- New main model(s): [new_model_stack]
+- Key capability changes:
+  - Context window: [shorter/same/longer + details]
+  - Tools / browsing: [describe changes]
+  - Multimodal (image/audio/video/code): [describe changes]
+  - Speed/cost: [describe changes]
+  - Safety/refusal behavior: [describe changes]
+- My main use cases:
+  - [use_case_1]
+  - [use_case_2]
+  - [use_case_3]
+
+My current prompt library (each prompt separated by ---):
+[PASTE_PROMPTS_HERE]
+
+For each prompt, follow this workflow:
+
+1) Identify role &amp; workflow
+- What is this prompt trying to do?
+- Is it a one-off “question” or a reusable workflow/system?
+
+2) Model routing decision
+Based on the new stack and capabilities, decide:
+- Best-fit model family now (choose one): [GPT-family / Claude-family / Gemini-family / Mistral-family / Local-small / Vision-first / Audio-first / Video-first]
+- Why this model is now a better fit than the old one (1–2 sentences).
+
+3) Status decision
+Assign one of:
+- KEEP: still works well with minimal tweaks.
+- UPDATE: should be rewritten to exploit new capabilities or avoid new limitations.
+- RETIRE: no longer needed, redundant, or better merged into another prompt.
+- MERGE: should be combined with another similar prompt (tell me which).
+
+4) Rewrite (if KEEP or UPDATE)
+Rewrite the prompt to:
+- Explicitly name the recommended model family when relevant.
+- Use structured output (lists, bullet points, or simple tables).
+- Include any new capabilities that matter (tools, browsing, multimodal, longer context, better reasoning).
+- Add 1–3 QA checks (how the model should verify its own output).
+
+5) SOP note
+Write a short “operator note” I can paste into Notion/Sheets:
+- When to use this prompt (trigger conditions).
+- What inputs are required.
+- What output format to expect.
+- Any caveats with the new model (e.g., more refusals, slower with huge inputs).
+
+6) Retirement rationale (if RETIRE or MERGE)
+If RETIRE:
+- Explain in 1–2 sentences why it should be retired (e.g., duplicated, outdated, replaced by tools/agents).
+If MERGE:
+- Suggest a new combined prompt name and what it should cover.
+
+Output format:
+Return a compact, structured list. For each prompt, use this template:
+
+PROMPT #[number]
+Original_name: [if present, infer if missing]
+Original_snippet: &quot;[first 1–2 key lines]&quot;
+Best_fit_model_family: [choice]
+Status: [KEEP/UPDATE/RETIRE/MERGE]
+
+Operator_note:
+- Role &amp; workflow: [1–2 sentences]
+- When to use: [bullets]
+- Required inputs: [bullets]
+- Expected output format: [bullets]
+- Caveats on new model: [1–3 bullets]
+
+If Status is KEEP or UPDATE:
+Updated_prompt:
+&quot;&quot;&quot;
+[full rewritten prompt here]
+&quot;&quot;&quot;
+
+If Status is RETIRE or MERGE:
+Retirement_or_merge_reason: [1–2 sentences]
+If MERGE: Suggested_combined_prompt_name: [name]
+
+General rules:
+- Think like a content operator / agency owner who needs this to be client-safe and repeatable.
+- Prefer fewer, stronger prompts over many overlapping ones.
+- If multiple models could work, pick one primary and mention an alternative in the Operator_note.
+- Assume this library will live in Notion or Google Sheets, so keep wording tight and scannable.
+- If my pasted prompts are messy or inconsistent, normalize naming and structure in your output.</pre>
+      </div>
+    </section>
+
+    <section class="content-band">
+      <h2>Example output</h2>
+      <div class="example-result">“PROMPT #3 — Blog Outline Generator → Status: UPDATE → Best_fit_model_family: Claude-family. Operator_note: Use when you have 5–20 pages of research and need a long-form, structured outline with section word counts. Updated_prompt includes: research compression, outline table, and a QA step that checks for duplicate angles.”</div>
+    </section>
+
+    <section class="channel-band">
+      <div><p class="eyebrow">More practical systems</p><h2>Get new workflows in Telegram.</h2></div>
+      <a class="button button-light" href="https://t.me/+fw2FOcllrAwyOThi" target="_blank" rel="noopener"><i data-lucide="send" aria-hidden="true"></i>Follow @fpromt</a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>FlowPrompt · Practical prompt engineering for real work.</span><a href="../../">Back to library</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Prompt copied</div>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="../../assets/prompt.js" defer></script>
+</body>
+</html>
