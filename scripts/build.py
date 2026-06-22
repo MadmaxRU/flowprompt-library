@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import html
 import json
+from datetime import datetime, timezone
 from pathlib import Path
 
 
@@ -37,6 +38,11 @@ def prompt_page(item: dict[str, object]) -> str:
   <meta property="og:type" content="article">
   <meta property="og:url" content="{BASE_URL}/prompts/{slug}/">
   <meta property="og:image" content="{BASE_URL}/assets/robot-business.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{title}">
+  <meta name="twitter:description" content="{summary}">
+  <meta name="twitter:image" content="{BASE_URL}/assets/robot-business.webp">
+  <link rel="alternate" type="application/atom+xml" title="FlowPrompt Library" href="{BASE_URL}/feed.xml">
   <link rel="icon" href="../../assets/favicon.png">
   <link rel="stylesheet" href="../../assets/styles.css">
   <script type="application/ld+json">
@@ -119,9 +125,66 @@ def main() -> None:
     sitemap.extend(f"  <url><loc>{html.escape(url)}</loc></url>" for url in urls)
     sitemap.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(sitemap) + "\n", encoding="utf-8")
+
+    feed_entries: list[str] = []
+    for item in sorted(items, key=lambda value: value.get("published_at", ""), reverse=True):
+        published = datetime.fromisoformat(str(item["published_at"])).replace(tzinfo=timezone.utc)
+        link = f"{BASE_URL}/prompts/{item['slug']}/"
+        feed_entries.append(
+            "\n".join(
+                [
+                    "  <entry>",
+                    f"    <title>{html.escape(str(item['title']))}</title>",
+                    f"    <link href=\"{html.escape(link)}\"/>",
+                    f"    <id>{html.escape(link)}</id>",
+                    f"    <updated>{published.isoformat().replace('+00:00', 'Z')}</updated>",
+                    f"    <summary>{html.escape(str(item['summary']))}</summary>",
+                    "  </entry>",
+                ]
+            )
+        )
+    latest_date = max(str(item["published_at"]) for item in items)
+    latest = datetime.fromisoformat(latest_date).replace(tzinfo=timezone.utc)
+    feed = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<feed xmlns="http://www.w3.org/2005/Atom">',
+        "  <title>FlowPrompt Library</title>",
+        f"  <link href=\"{BASE_URL}/feed.xml\" rel=\"self\"/>",
+        f"  <link href=\"{BASE_URL}/\"/>",
+        f"  <id>{BASE_URL}/</id>",
+        f"  <updated>{latest.isoformat().replace('+00:00', 'Z')}</updated>",
+        "  <subtitle>Practical, model-agnostic prompt systems for real work.</subtitle>",
+        *feed_entries,
+        "</feed>",
+    ]
+    (ROOT / "feed.xml").write_text("\n".join(feed) + "\n", encoding="utf-8")
+
+    llms_lines = [
+        "# FlowPrompt Library",
+        "",
+        "> Free, model-agnostic prompt systems for real work.",
+        "",
+        "FlowPrompt publishes copy-ready workflows for ChatGPT, Claude, Gemini, Mistral, creative AI, and automation tools.",
+        "",
+        "## Prompt systems",
+        "",
+    ]
+    llms_lines.extend(
+        f"- [{item['title']}]({BASE_URL}/prompts/{item['slug']}/): {item['summary']}"
+        for item in items
+    )
+    llms_lines.extend(
+        [
+            "",
+            "## Updates",
+            "",
+            f"- [Atom feed]({BASE_URL}/feed.xml)",
+            f"- [Telegram](https://t.me/fpromt)",
+        ]
+    )
+    (ROOT / "llms.txt").write_text("\n".join(llms_lines) + "\n", encoding="utf-8")
     print(f"Built {len(items)} prompt pages")
 
 
 if __name__ == "__main__":
     main()
-

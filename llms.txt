@@ -1,0 +1,33 @@
+# FlowPrompt Library
+
+> Free, model-agnostic prompt systems for real work.
+
+FlowPrompt publishes copy-ready workflows for ChatGPT, Claude, Gemini, Mistral, creative AI, and automation tools.
+
+## Prompt systems
+
+- [5-Step Cold Lead → Demo Booking Email Chain](https://madmaxru.github.io/flowprompt-library/prompts/cold-lead-demo-email-chain/): Build a five-touch outbound sequence that moves a relevant cold lead from pain awareness to a demo.
+- [Sales Page Friction & CTA Auditor](https://madmaxru.github.io/flowprompt-library/prompts/sales-page-friction-cta-audit/): Audit audience clarity, proof, friction, and CTA strength, then return exact conversion-focused fixes.
+- [Objection → 12-Angle Ad Matrix](https://madmaxru.github.io/flowprompt-library/prompts/objection-to-ad-angle-matrix/): Turn raw buyer objections into twelve distinct ad angles organized by fear, desire, proof, and urgency.
+- [Telegram Channel Positioning & Monetization Auditor](https://madmaxru.github.io/flowprompt-library/prompts/telegram-channel-positioning-audit/): Diagnose a Telegram channel’s promise, retention hooks, content gaps, and realistic monetization paths.
+- [Buyer-Language Mining Console](https://madmaxru.github.io/flowprompt-library/prompts/buyer-language-mining-console/): Mine reviews, comments, or survey notes for recurring pains, objections, and exact buyer language.
+- [Visual QA Gate for Client-Ready Assets](https://madmaxru.github.io/flowprompt-library/prompts/visual-qa-gate/): Run a pass/fail inspection for artifacts, readability, brand consistency, and platform fit.
+- [High-Conversion Marketplace Card Director](https://madmaxru.github.io/flowprompt-library/prompts/marketplace-card-director/): Design marketplace product cards with clear hierarchy, benefit communication, and conversion-focused composition.
+- [Vague Idea → Sora/Kling Shot Blueprint](https://madmaxru.github.io/flowprompt-library/prompts/sora-kling-shot-blueprint/): Convert a vague video idea into a timed storyboard, shot list, camera plan, and continuity rules.
+- [Investor-Grade Product Mockup Builder](https://madmaxru.github.io/flowprompt-library/prompts/investor-product-mockup-builder/): Create realistic product mockup direction with controlled materials, lighting, scale, and negative space.
+- [Sales Call → CRM & Follow-Up Console](https://madmaxru.github.io/flowprompt-library/prompts/sales-call-crm-console/): Transform a sales-call transcript into CRM fields, objections, buying signals, follow-up, and deal risk.
+- [SOP Builder for Any Repeated Process](https://madmaxru.github.io/flowprompt-library/prompts/repeated-process-sop-builder/): Turn an undocumented recurring process into an SOP with controls, owners, exceptions, and escalation rules.
+- [KPI Dashboard Brief Architect](https://madmaxru.github.io/flowprompt-library/prompts/kpi-dashboard-brief/): Translate raw business goals and available data into a decision-ready KPI dashboard specification.
+- [Chaos Chat → Structured Sprint Board](https://madmaxru.github.io/flowprompt-library/prompts/chaos-chat-sprint-board/): Compile messy team chat into a focused sprint with outcomes, owners, dependencies, risks, and check-ins.
+- [Support Inbox → Ops Console](https://madmaxru.github.io/flowprompt-library/prompts/support-inbox-ops-console/): Convert support tickets into developer-ready bugs, documentation gaps, retention risks, and next actions.
+- [One-Idea → 7-Day Content Engine](https://madmaxru.github.io/flowprompt-library/prompts/one-idea-seven-day-content-engine/): Repurpose one strong idea into a coherent week of posts, short videos, emails, and visual briefs.
+- [Weak Prompt → Audit-Grade Research Assistant](https://madmaxru.github.io/flowprompt-library/prompts/audit-grade-research-assistant/): Upgrade a vague research request into a constrained workflow with evidence, uncertainty labels, and self-QA.
+- [Freelancer Client Acquisition OS](https://madmaxru.github.io/flowprompt-library/prompts/freelancer-client-acquisition-os/): Build a reusable freelancer system for niche selection, offer design, outreach, proof, and delivery handoff.
+- [Telegram Channel Operator & Swipe File Builder](https://madmaxru.github.io/flowprompt-library/prompts/telegram-channel-operator-os/): Operate a Telegram content product with editorial planning, repeat control, packaging, and monetization memory.
+- [Feature Drop → Revenue-Focused Test Plan](https://madmaxru.github.io/flowprompt-library/prompts/ai-feature-revenue-test-plan/): Turn an AI feature announcement into practical revenue experiments, success criteria, and warning labels.
+- [Prompt Library Upgrader & Retirement Auditor](https://madmaxru.github.io/flowprompt-library/prompts/prompt-library-upgrade-auditor/): Audit an existing prompt library after a model update and decide what to keep, revise, test, or retire.
+
+## Updates
+
+- [Atom feed](https://madmaxru.github.io/flowprompt-library/feed.xml)
+- [Telegram](https://t.me/fpromt)

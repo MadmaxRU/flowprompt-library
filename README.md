@@ -10,6 +10,10 @@ Live site: <https://madmaxru.github.io/flowprompt-library/>
 
 Telegram: <https://t.me/fpromt>
 
+Atom feed: <https://madmaxru.github.io/flowprompt-library/feed.xml>
+
+AI-readable index: <https://madmaxru.github.io/flowprompt-library/llms.txt>
+
 ## Local preview
 
 ```bash
@@ -22,4 +26,3 @@ Open `http://localhost:4173`.
 
 Prompt records live in `data/prompts.json`. Run `python scripts/build.py` after
 editing the data to rebuild individual prompt pages and `sitemap.xml`.
-

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>FlowPrompt Library</title>
+  <link href="https://madmaxru.github.io/flowprompt-library/feed.xml" rel="self"/>
+  <link href="https://madmaxru.github.io/flowprompt-library/"/>
+  <id>https://madmaxru.github.io/flowprompt-library/</id>
+  <updated>2026-06-18T00:00:00Z</updated>
+  <subtitle>Practical, model-agnostic prompt systems for real work.</subtitle>
+  <entry>
+    <title>Buyer-Language Mining Console</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/buyer-language-mining-console/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/buyer-language-mining-console/</id>
+    <updated>2026-06-18T00:00:00Z</updated>
+    <summary>Mine reviews, comments, or survey notes for recurring pains, objections, and exact buyer language.</summary>
+  </entry>
+  <entry>
+    <title>Support Inbox → Ops Console</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/support-inbox-ops-console/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/support-inbox-ops-console/</id>
+    <updated>2026-06-18T00:00:00Z</updated>
+    <summary>Convert support tickets into developer-ready bugs, documentation gaps, retention risks, and next actions.</summary>
+  </entry>
+  <entry>
+    <title>Investor-Grade Product Mockup Builder</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/investor-product-mockup-builder/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/investor-product-mockup-builder/</id>
+    <updated>2026-06-11T00:00:00Z</updated>
+    <summary>Create realistic product mockup direction with controlled materials, lighting, scale, and negative space.</summary>
+  </entry>
+  <entry>
+    <title>Chaos Chat → Structured Sprint Board</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/chaos-chat-sprint-board/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/chaos-chat-sprint-board/</id>
+    <updated>2026-06-10T00:00:00Z</updated>
+    <summary>Compile messy team chat into a focused sprint with outcomes, owners, dependencies, risks, and check-ins.</summary>
+  </entry>
+  <entry>
+    <title>Freelancer Client Acquisition OS</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/freelancer-client-acquisition-os/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/freelancer-client-acquisition-os/</id>
+    <updated>2026-06-08T00:00:00Z</updated>
+    <summary>Build a reusable freelancer system for niche selection, offer design, outreach, proof, and delivery handoff.</summary>
+  </entry>
+  <entry>
+    <title>Feature Drop → Revenue-Focused Test Plan</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/ai-feature-revenue-test-plan/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/ai-feature-revenue-test-plan/</id>
+    <updated>2026-06-07T00:00:00Z</updated>
+    <summary>Turn an AI feature announcement into practical revenue experiments, success criteria, and warning labels.</summary>
+  </entry>
+  <entry>
+    <title>Prompt Library Upgrader &amp; Retirement Auditor</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/prompt-library-upgrade-auditor/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/prompt-library-upgrade-auditor/</id>
+    <updated>2026-06-07T00:00:00Z</updated>
+    <summary>Audit an existing prompt library after a model update and decide what to keep, revise, test, or retire.</summary>
+  </entry>
+  <entry>
+    <title>Telegram Channel Positioning &amp; Monetization Auditor</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/telegram-channel-positioning-audit/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/telegram-channel-positioning-audit/</id>
+    <updated>2026-06-04T00:00:00Z</updated>
+    <summary>Diagnose a Telegram channel’s promise, retention hooks, content gaps, and realistic monetization paths.</summary>
+  </entry>
+  <entry>
+    <title>Vague Idea → Sora/Kling Shot Blueprint</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/sora-kling-shot-blueprint/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/sora-kling-shot-blueprint/</id>
+    <updated>2026-06-03T00:00:00Z</updated>
+    <summary>Convert a vague video idea into a timed storyboard, shot list, camera plan, and continuity rules.</summary>
+  </entry>
+  <entry>
+    <title>KPI Dashboard Brief Architect</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/kpi-dashboard-brief/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/kpi-dashboard-brief/</id>
+    <updated>2026-06-02T00:00:00Z</updated>
+    <summary>Translate raw business goals and available data into a decision-ready KPI dashboard specification.</summary>
+  </entry>
+  <entry>
+    <title>Telegram Channel Operator &amp; Swipe File Builder</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/telegram-channel-operator-os/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/telegram-channel-operator-os/</id>
+    <updated>2026-06-01T00:00:00Z</updated>
+    <summary>Operate a Telegram content product with editorial planning, repeat control, packaging, and monetization memory.</summary>
+  </entry>
+  <entry>
+    <title>High-Conversion Marketplace Card Director</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/marketplace-card-director/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/marketplace-card-director/</id>
+    <updated>2026-05-30T00:00:00Z</updated>
+    <summary>Design marketplace product cards with clear hierarchy, benefit communication, and conversion-focused composition.</summary>
+  </entry>
+  <entry>
+    <title>SOP Builder for Any Repeated Process</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/repeated-process-sop-builder/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/repeated-process-sop-builder/</id>
+    <updated>2026-05-29T00:00:00Z</updated>
+    <summary>Turn an undocumented recurring process into an SOP with controls, owners, exceptions, and escalation rules.</summary>
+  </entry>
+  <entry>
+    <title>Objection → 12-Angle Ad Matrix</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/objection-to-ad-angle-matrix/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/objection-to-ad-angle-matrix/</id>
+    <updated>2026-05-28T00:00:00Z</updated>
+    <summary>Turn raw buyer objections into twelve distinct ad angles organized by fear, desire, proof, and urgency.</summary>
+  </entry>
+  <entry>
+    <title>Visual QA Gate for Client-Ready Assets</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/visual-qa-gate/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/visual-qa-gate/</id>
+    <updated>2026-05-27T00:00:00Z</updated>
+    <summary>Run a pass/fail inspection for artifacts, readability, brand consistency, and platform fit.</summary>
+  </entry>
+  <entry>
+    <title>Weak Prompt → Audit-Grade Research Assistant</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/audit-grade-research-assistant/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/audit-grade-research-assistant/</id>
+    <updated>2026-05-27T00:00:00Z</updated>
+    <summary>Upgrade a vague research request into a constrained workflow with evidence, uncertainty labels, and self-QA.</summary>
+  </entry>
+  <entry>
+    <title>5-Step Cold Lead → Demo Booking Email Chain</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/cold-lead-demo-email-chain/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/cold-lead-demo-email-chain/</id>
+    <updated>2026-05-26T00:00:00Z</updated>
+    <summary>Build a five-touch outbound sequence that moves a relevant cold lead from pain awareness to a demo.</summary>
+  </entry>
+  <entry>
+    <title>Sales Page Friction &amp; CTA Auditor</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/sales-page-friction-cta-audit/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/sales-page-friction-cta-audit/</id>
+    <updated>2026-05-26T00:00:00Z</updated>
+    <summary>Audit audience clarity, proof, friction, and CTA strength, then return exact conversion-focused fixes.</summary>
+  </entry>
+  <entry>
+    <title>Sales Call → CRM &amp; Follow-Up Console</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/sales-call-crm-console/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/sales-call-crm-console/</id>
+    <updated>2026-05-26T00:00:00Z</updated>
+    <summary>Transform a sales-call transcript into CRM fields, objections, buying signals, follow-up, and deal risk.</summary>
+  </entry>
+  <entry>
+    <title>One-Idea → 7-Day Content Engine</title>
+    <link href="https://madmaxru.github.io/flowprompt-library/prompts/one-idea-seven-day-content-engine/"/>
+    <id>https://madmaxru.github.io/flowprompt-library/prompts/one-idea-seven-day-content-engine/</id>
+    <updated>2026-05-25T00:00:00Z</updated>
+    <summary>Repurpose one strong idea into a coherent week of posts, short videos, emails, and visual briefs.</summary>
+  </entry>
+</feed>
